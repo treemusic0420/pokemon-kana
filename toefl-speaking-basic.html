@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="manifest" href="manifest.webmanifest?v=91">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png">
+  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ポケモン学習">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#fff8e5">
+  <title>TOEFL Speaking ①</title><link rel="stylesheet" href="toefl-speaking.css?v=91">
+</head>
+<body data-speaking-mode="basic">
+<main>
+  <header><a href="./?v=91">〈 ホーム</a><h1>TOEFL Speaking ①</h1><b id="count"></b></header>
+  <progress id="progress" max="4" value="0" aria-label="学習のすすみぐあい"></progress>
+  <section id="welcome" class="panel">
+    <h2>基礎編</h2>
+    <p id="introCopy">意見・感情（2問）／絵の描写（1問）／お願い（1問）<br>1セット4問。英語で話してみよう！</p>
+    <div class="settings">
+      <label for="prepSeconds">準備時間<select id="prepSeconds"><option value="5" selected>5秒</option><option value="0">0秒</option></select></label>
+      <label for="speechRate">読み上げ速度<select id="speechRate"><option value="0.75">0.75倍</option><option value="0.9" selected>0.9倍</option><option value="1">1.0倍</option></select></label>
+    </div>
+    <p>録音はこの画面でのみ再生できます。保存・送信はしません。</p>
+    <div class="actions" id="welcomeActions"><button id="startMic">録音して はじめる</button><button class="secondary" id="startNoMic">録音なしで はじめる</button></div>
+    <div id="permission" hidden><p role="status">マイクの利用を確認しています。</p><button id="skipPermission" class="secondary">録音なしで すすむ</button></div>
+  </section>
+  <section id="game" hidden>
+    <h2 id="typeTitle"></h2><p id="retryNote" hidden>おなじ問題でもういちど練習しよう！</p>
+    <p id="phaseTitle" role="status"></p>
+    <div id="pictures"></div><p id="frameCount" hidden></p>
+    <div id="vocab"><h3>ヒントの英単語</h3><div id="wordList"></div></div>
+    <div id="promptBox" hidden><p id="promptText" lang="en"></p><p id="speechStatus" role="status"></p>
+      <div id="promptActions" class="actions" hidden><button class="secondary" id="replayPrompt">もういちど よみあげる</button><button class="secondary" id="skipPrompt">よみあげを省略して すすむ</button></div>
+    </div>
+    <p id="notice" role="status" hidden></p>
+    <div id="previewActions" hidden>
+      <p id="micState"></p><div class="actions"><button id="enableMic" class="secondary" hidden>マイクを使う</button><button id="startPrompt">もんだいを きく</button></div>
+    </div>
+    <div id="clock" hidden><div id="timer" aria-label="残り時間"></div><progress id="timerBar" value="0" max="30" aria-label="残り時間"></progress></div>
+    <div id="answerActions" hidden><p id="recordStatus" role="status"></p><button id="endAnswer" class="stop">回答をおわる</button></div>
+    <div id="review" hidden>
+      <h3>じぶんの回答</h3><p id="recordInfo"></p><audio id="playback" controls preload="metadata" hidden></audio>
+      <div id="modelBox"><h3>模範解答（れい）</h3><p id="modelText" lang="en"></p><button id="readModel" class="secondary">🔊 模範解答をきく</button></div>
+      <button id="nextQuestion" class="green">つぎのもんだい</button>
+    </div>
+  </section>
+  <section id="done" hidden><div class="trophy">🏆</div><h2>よくできました！</h2><p>4もん クリア！</p><button id="restart" class="green">もういちど</button> <a href="./?v=91">ホームへ</a></section>
+  <small>Ver.0.91<br>オリジナル練習教材（公式問題・画像・音声は使用していません）</small>
+</main>
+<script src="collection.js?v=91"></script>
+<script src="toefl-speaking-data.js?v=91"></script>
+<script src="toefl-speaking.js?v=91"></script>
+</body>
+</html>
