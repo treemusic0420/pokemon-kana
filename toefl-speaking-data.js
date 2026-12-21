@@ -61,5 +61,53 @@ window.ToeflSpeakingQuestions = [
     words: ["park", "lost puppy", "collar", "phone", "owner", "goodbye"],
     prompt: "Tell me the story from the beginning to the end. Use the pictures and words to help you.",
     model: "A boy was walking in the park when he found a lost puppy. He looked at its collar and asked an adult for help. She called the owner. The owner came to get the puppy, and the boy waved goodbye."
+  },
+  {
+    "id": "opinion-school-trip",
+    "type": "opinion",
+    "pictures": [
+      {
+        "src": "toefl-trip-zoo.webp",
+        "alt": "Children visiting a zoo and looking at a giraffe",
+        "label": "zoo"
+      },
+      {
+        "src": "toefl-trip-aquarium.webp",
+        "alt": "Children looking at fish and a sea turtle at an aquarium",
+        "label": "aquarium"
+      },
+      {
+        "src": "toefl-trip-museum.webp",
+        "alt": "Children looking at a solar system model in a science museum",
+        "label": "science museum"
+      }
+    ],
+    "words": [
+      "zoo",
+      "aquarium",
+      "science museum",
+      "animals",
+      "planets"
+    ],
+    "prompt": "Your class is going on a school trip. Which place would you like to visit? Choose one and tell me why.",
+    "model": "I'd like to go to the aquarium because I love sea animals. I want to see a sea turtle."
+  },
+  {
+    "id": "questions-pet-rabbit",
+    "type": "questions",
+    "pictures": [
+      {
+        "src": "toefl-pet-rabbit.webp",
+        "alt": "A child holding a pet rabbit at home"
+      }
+    ],
+    "words": [
+      "rabbit",
+      "name",
+      "age",
+      "food"
+    ],
+    "prompt": "Your friend has a new pet rabbit. Ask your friend three questions about the rabbit.",
+    "model": "What's your rabbit's name? How old is it? What does it like to eat?"
   }
 ];
