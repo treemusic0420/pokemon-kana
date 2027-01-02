@@ -1,1803 +1,1803 @@
-/* Original TOEFL Primary-oriented vocabulary, one step beyond elementary everyday words. Not official test questions. */
+/* Original TOEFL Primary-oriented basic vocabulary. Not official test questions. */
 const TOEFL_BASIC_WORDS = [
   {
-    "word": "assignment",
-    "meaning": "かだい",
-    "example": "Please hand in your assignment on Friday.",
-    "translation": "きんようびに かだいを だしてね。",
+    "word": "classroom",
+    "meaning": "きょうしつ",
+    "example": "Our classroom has twenty desks.",
+    "translation": "わたしたちの きょうしつには つくえが20こ あります。",
     "group": "school",
-    "offset": 20,
-    "answer": "assignment"
+    "offset": 4,
+    "answer": "classroom"
   },
   {
-    "word": "instruction",
-    "meaning": "しじ",
-    "example": "Read each instruction carefully.",
-    "translation": "ひとつずつ しじを よく よんでね。",
+    "word": "notebook",
+    "meaning": "ノート",
+    "example": "I write new words in my notebook.",
+    "translation": "あたらしい たんごを ノートに かきます。",
     "group": "school",
-    "offset": 10,
-    "answer": "instruction"
+    "offset": 24,
+    "answer": "notebook"
   },
   {
-    "word": "subject",
-    "meaning": "きょうか",
-    "example": "Science is my favorite subject.",
-    "translation": "りかは わたしの いちばん すきな きょうかです。",
+    "word": "pencil",
+    "meaning": "えんぴつ",
+    "example": "Use a pencil to write your name.",
+    "translation": "えんぴつで なまえを かいてね。",
     "group": "school",
-    "offset": 23,
-    "answer": "subject"
+    "offset": 6,
+    "answer": "pencil"
   },
   {
-    "word": "sentence",
-    "meaning": "ぶん",
-    "example": "Write one sentence about your dog.",
-    "translation": "いぬについて ぶんを ひとつ かいてね。",
-    "group": "school",
-    "offset": 10,
-    "answer": "sentence"
-  },
-  {
-    "word": "paragraph",
-    "meaning": "だんらく",
-    "example": "The first paragraph describes a lake.",
-    "translation": "さいしょの だんらくは みずうみを せつめいしています。",
+    "word": "eraser",
+    "meaning": "けしゴム",
+    "example": "I need an eraser to fix this mistake.",
+    "translation": "この まちがいを なおす けしゴムが ひつようです。",
     "group": "school",
     "offset": 10,
-    "answer": "paragraph"
+    "answer": "eraser"
   },
   {
-    "word": "title",
-    "meaning": "だいめい",
-    "example": "Think of a title for your story.",
-    "translation": "おはなしの だいめいを かんがえてね。",
+    "word": "ruler",
+    "meaning": "ものさし",
+    "example": "Draw a straight line with a ruler.",
+    "translation": "ものさしで まっすぐな せんを かいてね。",
     "group": "school",
-    "offset": 11,
-    "answer": "title"
+    "offset": 28,
+    "answer": "ruler"
   },
   {
-    "word": "chapter",
-    "meaning": "しょう",
-    "example": "We will read the next chapter today.",
-    "translation": "きょうは つぎの しょうを よみます。",
+    "word": "scissors",
+    "meaning": "はさみ",
+    "example": "Cut the paper with scissors.",
+    "translation": "はさみで かみを きってね。",
     "group": "school",
-    "offset": 22,
-    "answer": "chapter"
+    "offset": 19,
+    "answer": "scissors"
   },
   {
-    "word": "information",
-    "meaning": "じょうほう",
-    "example": "Look for information about whales.",
-    "translation": "クジラについての じょうほうを さがしてね。",
+    "word": "backpack",
+    "meaning": "リュックサック",
+    "example": "My backpack is under the chair.",
+    "translation": "わたしの リュックサックは いすの したに あります。",
+    "group": "school",
+    "offset": 3,
+    "answer": "backpack"
+  },
+  {
+    "word": "desk",
+    "meaning": "つくえ",
+    "example": "Put your book on the desk.",
+    "translation": "ほんを つくえの うえに おいてね。",
+    "group": "school",
+    "offset": 21,
+    "answer": "desk"
+  },
+  {
+    "word": "whiteboard",
+    "meaning": "ホワイトボード",
+    "example": "The teacher writes on the whiteboard.",
+    "translation": "せんせいは ホワイトボードに かきます。",
+    "group": "school",
+    "offset": 26,
+    "answer": "whiteboard"
+  },
+  {
+    "word": "worksheet",
+    "meaning": "れんしゅうプリント",
+    "example": "Please finish the worksheet before lunch.",
+    "translation": "おひるごはんの まえに れんしゅうプリントを おわらせてね。",
+    "group": "school",
+    "offset": 18,
+    "answer": "worksheet"
+  },
+  {
+    "word": "homework",
+    "meaning": "しゅくだい",
+    "example": "I do my homework after school.",
+    "translation": "がっこうの あとに しゅくだいを します。",
+    "group": "school",
+    "offset": 8,
+    "answer": "homework"
+  },
+  {
+    "word": "lesson",
+    "meaning": "じゅぎょう",
+    "example": "Our English lesson begins at nine.",
+    "translation": "えいごの じゅぎょうは 9じに はじまります。",
+    "group": "school",
+    "offset": 12,
+    "answer": "lesson"
+  },
+  {
+    "word": "test",
+    "meaning": "テスト",
+    "example": "We have a spelling test tomorrow.",
+    "translation": "あしたは つづりの テストが あります。",
+    "group": "school",
+    "offset": 19,
+    "answer": "test"
+  },
+  {
+    "word": "question",
+    "meaning": "しつもん",
+    "example": "I have a question for my teacher.",
+    "translation": "せんせいに しつもんが あります。",
     "group": "school",
     "offset": 9,
-    "answer": "information"
+    "answer": "question"
   },
   {
-    "word": "example",
-    "meaning": "れい",
-    "example": "Can you give me an example?",
-    "translation": "れいを ひとつ おしえてくれる？",
+    "word": "answer",
+    "meaning": "こたえ",
+    "example": "Write your answer on the paper.",
+    "translation": "こたえを かみに かいてね。",
     "group": "school",
-    "offset": 19,
-    "answer": "example"
+    "offset": 11,
+    "answer": "answer"
   },
   {
-    "word": "explanation",
-    "meaning": "せつめい",
-    "example": "Her explanation helped me understand.",
-    "translation": "かのじょの せつめいで よく わかりました。",
+    "word": "project",
+    "meaning": "さくひん・かだい",
+    "example": "We are making a science project.",
+    "translation": "りかの さくひんを つくっています。",
     "group": "school",
-    "offset": 4,
-    "answer": "explanation"
+    "offset": 24,
+    "answer": "project"
   },
   {
-    "word": "mistake",
-    "meaning": "まちがい",
-    "example": "I found a mistake on this page.",
-    "translation": "この ページで まちがいを みつけました。",
+    "word": "dictionary",
+    "meaning": "じしょ",
+    "example": "Look up the word in a dictionary.",
+    "translation": "じしょで その たんごを しらべてね。",
     "group": "school",
-    "offset": 10,
-    "answer": "mistake"
+    "offset": 22,
+    "answer": "dictionary"
   },
   {
-    "word": "reason",
-    "meaning": "りゆう",
-    "example": "Tell me the reason for your choice.",
-    "translation": "それを えらんだ りゆうを おしえてね。",
-    "group": "school",
-    "offset": 12,
-    "answer": "reason"
-  },
-  {
-    "word": "report",
-    "meaning": "ほうこくしょ",
-    "example": "I wrote a report about insects.",
-    "translation": "こんちゅうについて ほうこくしょを かきました。",
-    "group": "school",
-    "offset": 10,
-    "answer": "report"
-  },
-  {
-    "word": "presentation",
-    "meaning": "はっぴょう",
-    "example": "Our presentation is about the moon.",
-    "translation": "わたしたちの はっぴょうは つきについてです。",
-    "group": "school",
-    "offset": 4,
-    "answer": "presentation"
-  },
-  {
-    "word": "experiment",
-    "meaning": "じっけん",
-    "example": "We did an experiment with water.",
-    "translation": "みずを つかって じっけんを しました。",
-    "group": "school",
-    "offset": 10,
-    "answer": "experiment"
-  },
-  {
-    "word": "result",
-    "meaning": "けっか",
-    "example": "Write down the result of the race.",
-    "translation": "レースの けっかを かいてね。",
-    "group": "school",
-    "offset": 15,
-    "answer": "result"
-  },
-  {
-    "word": "rule",
-    "meaning": "きまり",
-    "example": "There is a new rule in our class.",
-    "translation": "クラスに あたらしい きまりが あります。",
-    "group": "school",
-    "offset": 15,
-    "answer": "rule"
-  },
-  {
-    "word": "schedule",
-    "meaning": "よていひょう",
-    "example": "Check the schedule for tomorrow.",
-    "translation": "あしたの よていひょうを かくにんしてね。",
-    "group": "school",
-    "offset": 10,
-    "answer": "schedule"
-  },
-  {
-    "word": "activity",
-    "meaning": "かつどう",
-    "example": "Drawing is a fun activity.",
-    "translation": "えを かくことは たのしい かつどうです。",
-    "group": "school",
-    "offset": 17,
-    "answer": "activity"
-  },
-  {
-    "word": "material",
-    "meaning": "ざいりょう",
-    "example": "Paper is a useful material for crafts.",
-    "translation": "かみは こうさくに べんりな ざいりょうです。",
+    "word": "page",
+    "meaning": "ページ",
+    "example": "Open your book to page ten.",
+    "translation": "ほんの 10ページを ひらいてね。",
     "group": "school",
     "offset": 18,
-    "answer": "material"
+    "answer": "page"
   },
   {
-    "word": "entrance",
-    "meaning": "いりぐち",
-    "example": "Meet me at the main entrance.",
-    "translation": "おもな いりぐちで あおうね。",
+    "word": "map",
+    "meaning": "ちず",
+    "example": "We use a map to find the town.",
+    "translation": "まちを さがすために ちずを つかいます。",
+    "group": "school",
+    "offset": 9,
+    "answer": "map"
+  },
+  {
+    "word": "calendar",
+    "meaning": "カレンダー",
+    "example": "Mark your birthday on the calendar.",
+    "translation": "カレンダーに たんじょうびの しるしを つけてね。",
+    "group": "school",
+    "offset": 26,
+    "answer": "calendar"
+  },
+  {
+    "word": "kitchen",
+    "meaning": "だいどころ",
+    "example": "Dad is making lunch in the kitchen.",
+    "translation": "おとうさんは だいどころで おひるごはんを つくっています。",
+    "group": "home",
+    "offset": 27,
+    "answer": "kitchen"
+  },
+  {
+    "word": "bedroom",
+    "meaning": "しんしつ",
+    "example": "My bed is in the bedroom.",
+    "translation": "ベッドは しんしつに あります。",
+    "group": "home",
+    "offset": 17,
+    "answer": "bedroom"
+  },
+  {
+    "word": "bathroom",
+    "meaning": "おふろば・せんめんじょ",
+    "example": "I wash my hands in the bathroom.",
+    "translation": "せんめんじょで てを あらいます。",
+    "group": "home",
+    "offset": 23,
+    "answer": "bathroom"
+  },
+  {
+    "word": "living room",
+    "meaning": "リビング",
+    "example": "We watch TV in the living room.",
+    "translation": "リビングで テレビを みます。",
+    "group": "home",
+    "offset": 19,
+    "answer": "living room"
+  },
+  {
+    "word": "refrigerator",
+    "meaning": "れいぞうこ",
+    "example": "The milk is in the refrigerator.",
+    "translation": "ぎゅうにゅうは れいぞうこに あります。",
+    "group": "home",
+    "offset": 19,
+    "answer": "refrigerator"
+  },
+  {
+    "word": "shelf",
+    "meaning": "たな",
+    "example": "Put the books on the shelf.",
+    "translation": "ほんを たなに おいてね。",
+    "group": "home",
+    "offset": 21,
+    "answer": "shelf"
+  },
+  {
+    "word": "drawer",
+    "meaning": "ひきだし",
+    "example": "The socks are in the drawer.",
+    "translation": "くつしたは ひきだしに あります。",
+    "group": "home",
+    "offset": 21,
+    "answer": "drawer"
+  },
+  {
+    "word": "mirror",
+    "meaning": "かがみ",
+    "example": "Look at your face in the mirror.",
+    "translation": "かがみで じぶんの かおを みてね。",
+    "group": "home",
+    "offset": 25,
+    "answer": "mirror"
+  },
+  {
+    "word": "towel",
+    "meaning": "タオル",
+    "example": "Dry your hands with a towel.",
+    "translation": "タオルで てを ふいてね。",
+    "group": "home",
+    "offset": 22,
+    "answer": "towel"
+  },
+  {
+    "word": "blanket",
+    "meaning": "もうふ",
+    "example": "I use a blanket when I am cold.",
+    "translation": "さむいときは もうふを つかいます。",
+    "group": "home",
+    "offset": 8,
+    "answer": "blanket"
+  },
+  {
+    "word": "pillow",
+    "meaning": "まくら",
+    "example": "Put your head on the pillow.",
+    "translation": "あたまを まくらに のせてね。",
+    "group": "home",
+    "offset": 21,
+    "answer": "pillow"
+  },
+  {
+    "word": "lamp",
+    "meaning": "ランプ",
+    "example": "Turn on the lamp by the bed.",
+    "translation": "ベッドの そばの ランプを つけてね。",
+    "group": "home",
+    "offset": 12,
+    "answer": "lamp"
+  },
+  {
+    "word": "clock",
+    "meaning": "とけい",
+    "example": "The clock shows three o'clock.",
+    "translation": "とけいは 3じを しめしています。",
+    "group": "home",
+    "offset": 4,
+    "answer": "clock"
+  },
+  {
+    "word": "key",
+    "meaning": "かぎ",
+    "example": "Use the key to unlock the door.",
+    "translation": "かぎを つかって ドアを あけてね。",
+    "group": "home",
+    "offset": 8,
+    "answer": "key"
+  },
+  {
+    "word": "door",
+    "meaning": "ドア",
+    "example": "Please knock on the door.",
+    "translation": "ドアを ノックしてね。",
+    "group": "home",
+    "offset": 20,
+    "answer": "door"
+  },
+  {
+    "word": "window",
+    "meaning": "まど",
+    "example": "I can see the garden through the window.",
+    "translation": "まどから にわが みえます。",
+    "group": "home",
+    "offset": 33,
+    "answer": "window"
+  },
+  {
+    "word": "carpet",
+    "meaning": "じゅうたん",
+    "example": "The cat is sleeping on the carpet.",
+    "translation": "ねこが じゅうたんの うえで ねています。",
+    "group": "home",
+    "offset": 27,
+    "answer": "carpet"
+  },
+  {
+    "word": "plate",
+    "meaning": "おさら",
+    "example": "Put the sandwich on a plate.",
+    "translation": "サンドイッチを おさらに のせてね。",
+    "group": "home",
+    "offset": 22,
+    "answer": "plate"
+  },
+  {
+    "word": "bowl",
+    "meaning": "ボウル",
+    "example": "Pour the soup into a bowl.",
+    "translation": "スープを ボウルに いれてね。",
+    "group": "home",
+    "offset": 21,
+    "answer": "bowl"
+  },
+  {
+    "word": "spoon",
+    "meaning": "スプーン",
+    "example": "Eat the soup with a spoon.",
+    "translation": "スプーンで スープを たべてね。",
+    "group": "home",
+    "offset": 20,
+    "answer": "spoon"
+  },
+  {
+    "word": "playground",
+    "meaning": "あそびば",
+    "example": "The children play on the playground.",
+    "translation": "こどもたちは あそびばで あそびます。",
+    "group": "community",
+    "offset": 25,
+    "answer": "playground"
+  },
+  {
+    "word": "park",
+    "meaning": "こうえん",
+    "example": "We have a picnic in the park.",
+    "translation": "こうえんで ピクニックを します。",
+    "group": "community",
+    "offset": 24,
+    "answer": "park"
+  },
+  {
+    "word": "library",
+    "meaning": "としょかん",
+    "example": "You can borrow books at the library.",
+    "translation": "としょかんで ほんを かりられます。",
+    "group": "community",
+    "offset": 28,
+    "answer": "library"
+  },
+  {
+    "word": "museum",
+    "meaning": "はくぶつかん",
+    "example": "We saw a dinosaur at the museum.",
+    "translation": "はくぶつかんで きょうりゅうを みました。",
+    "group": "community",
+    "offset": 25,
+    "answer": "museum"
+  },
+  {
+    "word": "supermarket",
+    "meaning": "スーパーマーケット",
+    "example": "We buy fruit at the supermarket.",
+    "translation": "スーパーマーケットで くだものを かいます。",
     "group": "community",
     "offset": 20,
-    "answer": "entrance"
+    "answer": "supermarket"
   },
   {
-    "word": "exit",
-    "meaning": "でぐち",
-    "example": "The exit is at the end of the hall.",
-    "translation": "ろうかの おくに でぐちが あります。",
+    "word": "hospital",
+    "meaning": "びょういん",
+    "example": "The doctor works at the hospital.",
+    "translation": "おいしゃさんは びょういんで はたらきます。",
     "group": "community",
-    "offset": 4,
-    "answer": "exit"
+    "offset": 24,
+    "answer": "hospital"
   },
   {
-    "word": "direction",
-    "meaning": "ほうこう",
-    "example": "Which direction should we go?",
-    "translation": "どの ほうこうに いけば いいかな？",
-    "group": "community",
-    "offset": 6,
-    "answer": "direction"
-  },
-  {
-    "word": "destination",
-    "meaning": "もくてきち",
-    "example": "We finally reached our destination.",
-    "translation": "やっと もくてきちに つきました。",
-    "group": "community",
-    "offset": 23,
-    "answer": "destination"
-  },
-  {
-    "word": "intersection",
-    "meaning": "こうさてん",
-    "example": "Turn left at the intersection.",
-    "translation": "こうさてんで ひだりに まがってね。",
-    "group": "community",
-    "offset": 17,
-    "answer": "intersection"
-  },
-  {
-    "word": "pedestrian",
-    "meaning": "ほこうしゃ",
-    "example": "A pedestrian is waiting to cross.",
-    "translation": "ほこうしゃが わたるのを まっています。",
-    "group": "community",
-    "offset": 2,
-    "answer": "pedestrian"
-  },
-  {
-    "word": "traffic",
-    "meaning": "こうつう (くるまの ながれ)",
-    "example": "There is a lot of traffic today.",
-    "translation": "きょうは こうつうりょうが おおいです。",
-    "group": "community",
-    "offset": 18,
-    "answer": "traffic"
-  },
-  {
-    "word": "vehicle",
-    "meaning": "のりもの",
-    "example": "A truck is a large vehicle.",
-    "translation": "トラックは おおきな のりものです。",
+    "word": "restaurant",
+    "meaning": "レストラン",
+    "example": "We eat dinner at a restaurant.",
+    "translation": "レストランで ばんごはんを たべます。",
     "group": "community",
     "offset": 19,
-    "answer": "vehicle"
+    "answer": "restaurant"
   },
   {
-    "word": "passenger",
-    "meaning": "じょうきゃく",
-    "example": "Every passenger needs a ticket.",
-    "translation": "じょうきゃくは ひとりずつ チケットが ひつようです。",
-    "group": "community",
-    "offset": 6,
-    "answer": "passenger"
-  },
-  {
-    "word": "journey",
-    "meaning": "たび",
-    "example": "Our journey took three days.",
-    "translation": "わたしたちの たびは 3にちかかりました。",
+    "word": "bakery",
+    "meaning": "パンやさん",
+    "example": "The bakery sells fresh bread.",
+    "translation": "パンやさんは やきたての パンを うっています。",
     "group": "community",
     "offset": 4,
-    "answer": "journey"
+    "answer": "bakery"
   },
   {
-    "word": "platform",
-    "meaning": "えきの ホーム",
-    "example": "The train leaves from platform two.",
-    "translation": "でんしゃは 2ばん ホームから でます。",
+    "word": "station",
+    "meaning": "えき",
+    "example": "Meet me at the train station.",
+    "translation": "えきで あおうね。",
+    "group": "community",
+    "offset": 21,
+    "answer": "station"
+  },
+  {
+    "word": "bus stop",
+    "meaning": "バスてい",
+    "example": "We wait at the bus stop.",
+    "translation": "バスていで まちます。",
+    "group": "community",
+    "offset": 15,
+    "answer": "bus stop"
+  },
+  {
+    "word": "airport",
+    "meaning": "くうこう",
+    "example": "The plane lands at the airport.",
+    "translation": "ひこうきは くうこうに ちゃくりくします。",
+    "group": "community",
+    "offset": 23,
+    "answer": "airport"
+  },
+  {
+    "word": "zoo",
+    "meaning": "どうぶつえん",
+    "example": "We can see lions at the zoo.",
+    "translation": "どうぶつえんで ライオンが みられます。",
+    "group": "community",
+    "offset": 24,
+    "answer": "zoo"
+  },
+  {
+    "word": "farm",
+    "meaning": "のうじょう",
+    "example": "There are cows on the farm.",
+    "translation": "のうじょうには うしが います。",
     "group": "community",
     "offset": 22,
-    "answer": "platform"
+    "answer": "farm"
   },
   {
-    "word": "luggage",
-    "meaning": "りょこうの にもつ",
-    "example": "Keep your luggage near your seat.",
-    "translation": "りょこうの にもつは せきの ちかくに おいてね。",
+    "word": "post office",
+    "meaning": "ゆうびんきょく",
+    "example": "I send a letter at the post office.",
+    "translation": "ゆうびんきょくで てがみを おくります。",
     "group": "community",
-    "offset": 10,
-    "answer": "luggage"
+    "offset": 23,
+    "answer": "post office"
   },
   {
-    "word": "reservation",
-    "meaning": "よやく",
-    "example": "We made a reservation at the hotel.",
-    "translation": "ホテルの よやくを しました。",
+    "word": "gym",
+    "meaning": "たいいくかん",
+    "example": "We play basketball in the gym.",
+    "translation": "たいいくかんで バスケットボールを します。",
     "group": "community",
-    "offset": 10,
-    "answer": "reservation"
+    "offset": 26,
+    "answer": "gym"
   },
   {
-    "word": "reception",
-    "meaning": "うけつけ",
-    "example": "Please ask at reception.",
-    "translation": "うけつけで きいてね。",
+    "word": "theater",
+    "meaning": "げきじょう",
+    "example": "We watched a play at the theater.",
+    "translation": "げきじょうで おしばいを みました。",
     "group": "community",
-    "offset": 14,
-    "answer": "reception"
+    "offset": 25,
+    "answer": "theater"
   },
   {
-    "word": "appointment",
-    "meaning": "あう やくそく",
-    "example": "I have an appointment with the dentist.",
-    "translation": "はいしゃさんと あう やくそくが あります。",
+    "word": "swimming pool",
+    "meaning": "プール",
+    "example": "We swim in the swimming pool.",
+    "translation": "プールで およぎます。",
     "group": "community",
-    "offset": 10,
-    "answer": "appointment"
+    "offset": 15,
+    "answer": "swimming pool"
   },
   {
-    "word": "audience",
-    "meaning": "かんきゃく",
-    "example": "The audience clapped at the end.",
-    "translation": "さいごに かんきゃくが はくしゅを しました。",
+    "word": "beach",
+    "meaning": "すなはま",
+    "example": "We build sandcastles on the beach.",
+    "translation": "すなはまで すなの おしろを つくります。",
     "group": "community",
-    "offset": 4,
-    "answer": "audience"
+    "offset": 28,
+    "answer": "beach"
   },
   {
-    "word": "exhibition",
-    "meaning": "てんじかい",
-    "example": "We visited an art exhibition.",
-    "translation": "びじゅつの てんじかいに いきました。",
-    "group": "community",
-    "offset": 18,
-    "answer": "exhibition"
-  },
-  {
-    "word": "neighborhood",
-    "meaning": "きんじょ",
-    "example": "Our neighborhood has many trees.",
-    "translation": "わたしたちの きんじょには きが たくさん あります。",
+    "word": "bridge",
+    "meaning": "はし",
+    "example": "The bridge goes over the river.",
+    "translation": "はしは かわの うえに かかっています。",
     "group": "community",
     "offset": 4,
-    "answer": "neighborhood"
+    "answer": "bridge"
   },
   {
-    "word": "facility",
-    "meaning": "しせつ",
-    "example": "This sports facility has a pool.",
-    "translation": "この スポーツしせつには プールが あります。",
+    "word": "sidewalk",
+    "meaning": "ほどう",
+    "example": "Walk on the sidewalk, not the road.",
+    "translation": "どうろではなく ほどうを あるいてね。",
     "group": "community",
     "offset": 12,
-    "answer": "facility"
+    "answer": "sidewalk"
   },
   {
-    "word": "route",
-    "meaning": "みちすじ",
-    "example": "This route takes us to the zoo.",
-    "translation": "この みちすじを いくと どうぶつえんに つきます。",
-    "group": "community",
-    "offset": 5,
-    "answer": "route"
-  },
-  {
-    "word": "environment",
-    "meaning": "かんきょう",
-    "example": "We should protect the environment.",
-    "translation": "かんきょうを まもりましょう。",
+    "word": "mountain",
+    "meaning": "やま",
+    "example": "We can see a big mountain from here.",
+    "translation": "ここから おおきな やまが みえます。",
     "group": "nature",
-    "offset": 22,
-    "answer": "environment"
+    "offset": 17,
+    "answer": "mountain"
   },
   {
-    "word": "habitat",
-    "meaning": "すみか",
-    "example": "The forest is a habitat for deer.",
-    "translation": "もりは シカの すみかです。",
+    "word": "hill",
+    "meaning": "おか",
+    "example": "The children run up the hill.",
+    "translation": "こどもたちは おかを かけのぼります。",
     "group": "nature",
-    "offset": 16,
-    "answer": "habitat"
+    "offset": 24,
+    "answer": "hill"
   },
   {
-    "word": "species",
-    "meaning": "いきものの しゅるい",
-    "example": "Many species live in the ocean.",
-    "translation": "うみには たくさんの しゅるいの いきものが います。",
+    "word": "river",
+    "meaning": "かわ",
+    "example": "A boat is floating on the river.",
+    "translation": "ボートが かわに うかんでいます。",
     "group": "nature",
-    "offset": 5,
-    "answer": "species"
+    "offset": 26,
+    "answer": "river"
   },
   {
-    "word": "insect",
-    "meaning": "こんちゅう",
-    "example": "An ant is a small insect.",
-    "translation": "アリは ちいさな こんちゅうです。",
-    "group": "nature",
-    "offset": 18,
-    "answer": "insect"
-  },
-  {
-    "word": "mammal",
-    "meaning": "ほにゅうるい",
-    "example": "A dolphin is a mammal.",
-    "translation": "イルカは ほにゅうるいです。",
-    "group": "nature",
-    "offset": 15,
-    "answer": "mammal"
-  },
-  {
-    "word": "reptile",
-    "meaning": "はちゅうるい",
-    "example": "A lizard is a reptile.",
-    "translation": "トカゲは はちゅうるいです。",
-    "group": "nature",
-    "offset": 14,
-    "answer": "reptile"
-  },
-  {
-    "word": "surface",
-    "meaning": "ひょうめん",
-    "example": "Ice covered the surface of the pond.",
-    "translation": "いけの ひょうめんを こおりが おおいました。",
-    "group": "nature",
-    "offset": 16,
-    "answer": "surface"
-  },
-  {
-    "word": "temperature",
-    "meaning": "おんど",
-    "example": "The temperature is below zero.",
-    "translation": "おんどは 0どより ひくいです。",
-    "group": "nature",
-    "offset": 4,
-    "answer": "temperature"
-  },
-  {
-    "word": "climate",
-    "meaning": "きこう",
-    "example": "This island has a warm climate.",
-    "translation": "この しまは あたたかい きこうです。",
+    "word": "lake",
+    "meaning": "みずうみ",
+    "example": "There are ducks in the lake.",
+    "translation": "みずうみには アヒルが います。",
     "group": "nature",
     "offset": 23,
-    "answer": "climate"
+    "answer": "lake"
   },
   {
-    "word": "season",
-    "meaning": "きせつ",
-    "example": "Autumn is my favorite season.",
-    "translation": "あきは わたしの いちばん すきな きせつです。",
+    "word": "ocean",
+    "meaning": "うみ",
+    "example": "The blue ocean is very large.",
+    "translation": "あおい うみは とても ひろいです。",
     "group": "nature",
-    "offset": 22,
-    "answer": "season"
+    "offset": 9,
+    "answer": "ocean"
   },
   {
-    "word": "soil",
-    "meaning": "つち",
-    "example": "Plants grow well in this soil.",
-    "translation": "この つちでは しょくぶつが よく そだちます。",
+    "word": "forest",
+    "meaning": "もり",
+    "example": "Many animals live in the forest.",
+    "translation": "おおくの どうぶつが もりに すんでいます。",
     "group": "nature",
     "offset": 25,
-    "answer": "soil"
+    "answer": "forest"
   },
   {
-    "word": "root",
-    "meaning": "ねっこ",
-    "example": "Water enters the plant through its root.",
-    "translation": "みずは ねっこを とおって しょくぶつに はいります。",
+    "word": "field",
+    "meaning": "はらっぱ",
+    "example": "We play soccer in the field.",
+    "translation": "はらっぱで サッカーを します。",
     "group": "nature",
-    "offset": 35,
-    "answer": "root"
+    "offset": 22,
+    "answer": "field"
   },
   {
-    "word": "branch",
-    "meaning": "えだ",
-    "example": "A bird landed on a branch.",
-    "translation": "とりが えだに とまりました。",
-    "group": "nature",
-    "offset": 19,
-    "answer": "branch"
-  },
-  {
-    "word": "stream",
-    "meaning": "おがわ",
-    "example": "We saw fish in a small stream.",
-    "translation": "ちいさな おがわで さかなを みました。",
-    "group": "nature",
-    "offset": 23,
-    "answer": "stream"
-  },
-  {
-    "word": "waterfall",
-    "meaning": "たき",
-    "example": "The waterfall was very loud.",
-    "translation": "たきは とても おおきな おとを たてていました。",
+    "word": "island",
+    "meaning": "しま",
+    "example": "The island is surrounded by water.",
+    "translation": "しまは みずに かこまれています。",
     "group": "nature",
     "offset": 4,
-    "answer": "waterfall"
+    "answer": "island"
   },
   {
-    "word": "cave",
-    "meaning": "どうくつ",
-    "example": "Bats sleep inside the cave.",
-    "translation": "コウモリは どうくつの なかで ねむります。",
+    "word": "garden",
+    "meaning": "にわ",
+    "example": "Grandma grows flowers in her garden.",
+    "translation": "おばあさんは にわで はなを そだてています。",
     "group": "nature",
-    "offset": 22,
-    "answer": "cave"
-  },
-  {
-    "word": "desert",
-    "meaning": "さばく",
-    "example": "Very little rain falls in the desert.",
-    "translation": "さばくには あめが ほとんど ふりません。",
-    "group": "nature",
-    "offset": 30,
-    "answer": "desert"
-  },
-  {
-    "word": "coast",
-    "meaning": "かいがん",
-    "example": "We walked along the coast.",
-    "translation": "かいがんに そって あるきました。",
-    "group": "nature",
-    "offset": 20,
-    "answer": "coast"
-  },
-  {
-    "word": "planet",
-    "meaning": "わくせい",
-    "example": "Earth is a planet.",
-    "translation": "ちきゅうは わくせいです。",
-    "group": "nature",
-    "offset": 11,
-    "answer": "planet"
-  },
-  {
-    "word": "energy",
-    "meaning": "エネルギー",
-    "example": "Food gives our bodies energy.",
-    "translation": "たべものは からだに エネルギーを あたえます。",
-    "group": "nature",
-    "offset": 22,
-    "answer": "energy"
-  },
-  {
-    "word": "ingredient",
-    "meaning": "しょくざい",
-    "example": "Sugar is one ingredient in this cake.",
-    "translation": "さとうは この ケーキの しょくざいの ひとつです。",
-    "group": "daily",
-    "offset": 13,
-    "answer": "ingredient"
-  },
-  {
-    "word": "recipe",
-    "meaning": "つくりかた",
-    "example": "Follow this recipe to make soup.",
-    "translation": "この つくりかたに したがって スープを つくってね。",
-    "group": "daily",
-    "offset": 12,
-    "answer": "recipe"
-  },
-  {
-    "word": "meal",
-    "meaning": "しょくじ",
-    "example": "Breakfast is my first meal of the day.",
-    "translation": "あさごはんは 1にちの さいしょの しょくじです。",
-    "group": "daily",
-    "offset": 22,
-    "answer": "meal"
-  },
-  {
-    "word": "portion",
-    "meaning": "ひとりぶん",
-    "example": "I saved a portion for my sister.",
-    "translation": "いもうとのために ひとりぶん のこしました。",
-    "group": "daily",
-    "offset": 10,
-    "answer": "portion"
-  },
-  {
-    "word": "container",
-    "meaning": "ようき",
-    "example": "Put the berries in this container.",
-    "translation": "きのみを この ようきに いれてね。",
-    "group": "daily",
-    "offset": 24,
-    "answer": "container"
-  },
-  {
-    "word": "equipment",
-    "meaning": "どうぐや きかい",
-    "example": "We need special equipment for camping.",
-    "translation": "キャンプには とくべつな どうぐや きかいが ひつようです。",
-    "group": "daily",
-    "offset": 16,
-    "answer": "equipment"
-  },
-  {
-    "word": "tool",
-    "meaning": "こうぐ",
-    "example": "A hammer is a useful tool.",
-    "translation": "かなづちは べんりな こうぐです。",
-    "group": "daily",
-    "offset": 21,
-    "answer": "tool"
-  },
-  {
-    "word": "device",
-    "meaning": "きき",
-    "example": "This device measures the temperature.",
-    "translation": "この ききは おんどを はかります。",
-    "group": "daily",
-    "offset": 5,
-    "answer": "device"
-  },
-  {
-    "word": "battery",
-    "meaning": "でんち",
-    "example": "The toy needs a new battery.",
-    "translation": "おもちゃには あたらしい でんちが ひつようです。",
-    "group": "daily",
-    "offset": 20,
-    "answer": "battery"
-  },
-  {
-    "word": "furniture",
-    "meaning": "かぐ",
-    "example": "We moved the furniture to another room.",
-    "translation": "かぐを べつの へやへ うつしました。",
-    "group": "daily",
-    "offset": 13,
-    "answer": "furniture"
-  },
-  {
-    "word": "uniform",
-    "meaning": "せいふく",
-    "example": "He wears a uniform at school.",
-    "translation": "かれは がっこうで せいふくを きます。",
-    "group": "daily",
-    "offset": 11,
-    "answer": "uniform"
-  },
-  {
-    "word": "pattern",
-    "meaning": "もよう",
-    "example": "I like the pattern on your shirt.",
-    "translation": "シャツの もようが すきです。",
-    "group": "daily",
-    "offset": 11,
-    "answer": "pattern"
-  },
-  {
-    "word": "label",
-    "meaning": "ラベル",
-    "example": "Read the label on the bottle.",
-    "translation": "びんの ラベルを よんでね。",
-    "group": "daily",
-    "offset": 9,
-    "answer": "label"
-  },
-  {
-    "word": "receipt",
-    "meaning": "レシート",
-    "example": "Keep the receipt after you pay.",
-    "translation": "おかねを はらったら レシートを とっておいてね。",
-    "group": "daily",
-    "offset": 9,
-    "answer": "receipt"
-  },
-  {
-    "word": "discount",
-    "meaning": "わりびき",
-    "example": "The store offers a discount today.",
-    "translation": "おみせでは きょう わりびきが あります。",
-    "group": "daily",
-    "offset": 19,
-    "answer": "discount"
-  },
-  {
-    "word": "price",
-    "meaning": "ねだん",
-    "example": "What is the price of this pen?",
-    "translation": "この ペンの ねだんは いくらですか？",
-    "group": "daily",
-    "offset": 12,
-    "answer": "price"
-  },
-  {
-    "word": "amount",
-    "meaning": "りょう",
-    "example": "Add a small amount of salt.",
-    "translation": "すこしの りょうの しおを いれてね。",
-    "group": "daily",
-    "offset": 12,
-    "answer": "amount"
-  },
-  {
-    "word": "medicine",
-    "meaning": "くすり",
-    "example": "The doctor gave me some medicine.",
-    "translation": "おいしゃさんが くすりを くれました。",
-    "group": "daily",
-    "offset": 24,
-    "answer": "medicine"
-  },
-  {
-    "word": "exercise",
-    "meaning": "うんどう",
-    "example": "Daily exercise keeps us healthy.",
-    "translation": "まいにちの うんどうで からだが げんきになります。",
-    "group": "daily",
-    "offset": 6,
-    "answer": "exercise"
-  },
-  {
-    "word": "habit",
-    "meaning": "しゅうかん",
-    "example": "Reading before bed is a good habit.",
-    "translation": "ねるまえに ほんを よむのは よい しゅうかんです。",
-    "group": "daily",
     "offset": 29,
-    "answer": "habit"
+    "answer": "garden"
   },
   {
-    "word": "compare",
-    "meaning": "くらべる",
-    "example": "Let's compare these two pictures.",
-    "translation": "この 2まいの えを くらべよう。",
-    "group": "study_action",
+    "word": "flower",
+    "meaning": "はな",
+    "example": "A red flower grows by the fence.",
+    "translation": "さくの そばに あかい はなが さいています。",
+    "group": "nature",
     "offset": 6,
-    "answer": "compare"
+    "answer": "flower"
   },
   {
-    "word": "describe",
-    "meaning": "ようすを せつめいする",
-    "example": "Please describe the animal you saw.",
-    "translation": "みた どうぶつの ようすを せつめいしてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "describe"
-  },
-  {
-    "word": "identify",
-    "meaning": "みわける",
-    "example": "Can you identify this bird?",
-    "translation": "この とりが なにか みわけられる？",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "identify"
-  },
-  {
-    "word": "predict",
-    "meaning": "よそうする",
-    "example": "Can you predict what will happen next?",
-    "translation": "つぎに なにが おこるか よそうできる？",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "predict"
-  },
-  {
-    "word": "discover",
-    "meaning": "はっけんする",
-    "example": "You may discover a new fact.",
-    "translation": "あたらしい じじつを はっけんするかもしれません。",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "discover"
-  },
-  {
-    "word": "observe",
-    "meaning": "かんさつする",
-    "example": "We will observe how the plant grows.",
-    "translation": "しょくぶつが どう そだつか かんさつします。",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "observe"
-  },
-  {
-    "word": "measure",
-    "meaning": "はかる",
-    "example": "Use a ruler to measure the table.",
-    "translation": "ものさしで つくえの ながさを はかってね。",
-    "group": "study_action",
-    "offset": 15,
-    "answer": "measure"
-  },
-  {
-    "word": "calculate",
-    "meaning": "けいさんする",
-    "example": "Let's calculate the total cost.",
-    "translation": "ぜんぶの だいきんを けいさんしよう。",
-    "group": "study_action",
-    "offset": 6,
-    "answer": "calculate"
-  },
-  {
-    "word": "organize",
-    "meaning": "せいりする",
-    "example": "Please organize your notes by topic.",
-    "translation": "ノートを テーマごとに せいりしてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "organize"
-  },
-  {
-    "word": "prepare",
-    "meaning": "じゅんびする",
-    "example": "We need to prepare for the trip.",
-    "translation": "りょこうの じゅんびを しないとね。",
-    "group": "study_action",
-    "offset": 11,
-    "answer": "prepare"
-  },
-  {
-    "word": "review",
-    "meaning": "ふくしゅうする",
-    "example": "Let's review yesterday's lesson.",
-    "translation": "きのうの じゅぎょうを ふくしゅうしよう。",
-    "group": "study_action",
-    "offset": 6,
-    "answer": "review"
-  },
-  {
-    "word": "complete",
-    "meaning": "かんせいさせる",
-    "example": "Try to complete the puzzle today.",
-    "translation": "きょう パズルを かんせいさせてみてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "complete"
-  },
-  {
-    "word": "improve",
-    "meaning": "じょうたつする",
-    "example": "You can improve with practice.",
-    "translation": "れんしゅうすると じょうたつできます。",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "improve"
-  },
-  {
-    "word": "solve",
-    "meaning": "とく",
-    "example": "Can you solve this math problem?",
-    "translation": "この さんすうの もんだいを とける？",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "solve"
-  },
-  {
-    "word": "record",
-    "meaning": "きろくする",
-    "example": "Please record the results in your notebook.",
-    "translation": "けっかを ノートに きろくしてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "record"
-  },
-  {
-    "word": "select",
-    "meaning": "えらびだす",
-    "example": "Please select one topic from the list.",
-    "translation": "リストから テーマを ひとつ えらびだしてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "select"
-  },
-  {
-    "word": "sort",
-    "meaning": "わける",
-    "example": "Let's sort the cards by color.",
-    "translation": "カードを いろごとに わけよう。",
-    "group": "study_action",
-    "offset": 6,
-    "answer": "sort"
-  },
-  {
-    "word": "concentrate",
-    "meaning": "しゅうちゅうする",
-    "example": "I need to concentrate on my work.",
-    "translation": "べんきょうに しゅうちゅうしないと。",
-    "group": "study_action",
-    "offset": 10,
-    "answer": "concentrate"
-  },
-  {
-    "word": "imagine",
-    "meaning": "そうぞうする",
-    "example": "Try to imagine life on the moon.",
-    "translation": "つきでの せいかつを そうぞうしてみてね。",
-    "group": "study_action",
-    "offset": 7,
-    "answer": "imagine"
-  },
-  {
-    "word": "realize",
-    "meaning": "きづく",
-    "example": "Did you realize your answer was wrong?",
-    "translation": "こたえが まちがっていることに きづいた？",
-    "group": "study_action",
-    "offset": 8,
-    "answer": "realize"
-  },
-  {
-    "word": "suggest",
-    "meaning": "ていあんする",
-    "example": "Can you suggest a game to play?",
-    "translation": "あそぶ ゲームを ていあんしてくれる？",
-    "group": "action",
-    "offset": 8,
-    "answer": "suggest"
-  },
-  {
-    "word": "decide",
-    "meaning": "きめる",
-    "example": "We must decide where to go.",
-    "translation": "どこへ いくか きめないとね。",
-    "group": "action",
-    "offset": 8,
-    "answer": "decide"
-  },
-  {
-    "word": "agree",
-    "meaning": "さんせいする",
-    "example": "I agree with your idea.",
-    "translation": "あなたの かんがえに さんせいします。",
-    "group": "action",
-    "offset": 2,
-    "answer": "agree"
-  },
-  {
-    "word": "disagree",
-    "meaning": "さんせいしない",
-    "example": "I disagree with that plan.",
-    "translation": "その けいかくには さんせいしません。",
-    "group": "action",
-    "offset": 2,
-    "answer": "disagree"
-  },
-  {
-    "word": "promise",
-    "meaning": "やくそくする",
-    "example": "I promise to be careful.",
-    "translation": "きを つけると やくそくします。",
-    "group": "action",
-    "offset": 2,
-    "answer": "promise"
-  },
-  {
-    "word": "refuse",
-    "meaning": "ことわる",
-    "example": "You can refuse the offer.",
-    "translation": "その もうしでを ことわっても いいよ。",
-    "group": "action",
-    "offset": 8,
-    "answer": "refuse"
-  },
-  {
-    "word": "allow",
-    "meaning": "ゆるす",
-    "example": "Please allow me to try again.",
-    "translation": "もういちど やらせてください。",
-    "group": "action",
-    "offset": 7,
-    "answer": "allow"
-  },
-  {
-    "word": "protect",
-    "meaning": "まもる",
-    "example": "We must protect wild animals.",
-    "translation": "やせいの どうぶつを まもらなければなりません。",
-    "group": "action",
-    "offset": 8,
-    "answer": "protect"
-  },
-  {
-    "word": "avoid",
-    "meaning": "さける",
-    "example": "Try to avoid the puddles.",
-    "translation": "みずたまりを さけてね。",
-    "group": "action",
-    "offset": 7,
-    "answer": "avoid"
-  },
-  {
-    "word": "prevent",
-    "meaning": "ふせぐ",
-    "example": "A helmet helps prevent head injuries.",
-    "translation": "ヘルメットは あたまの けがを ふせぐのに やくだちます。",
-    "group": "action",
-    "offset": 15,
-    "answer": "prevent"
-  },
-  {
-    "word": "repair",
-    "meaning": "しゅうりする",
-    "example": "Dad can repair the broken chair.",
-    "translation": "おとうさんは こわれた いすを しゅうりできます。",
-    "group": "action",
-    "offset": 8,
-    "answer": "repair"
-  },
-  {
-    "word": "replace",
-    "meaning": "とりかえる",
-    "example": "We need to replace the old battery.",
-    "translation": "ふるい でんちを とりかえないとね。",
-    "group": "action",
-    "offset": 11,
-    "answer": "replace"
-  },
-  {
-    "word": "deliver",
-    "meaning": "とどける",
-    "example": "They will deliver the package today.",
-    "translation": "きょう にもつを とどけてくれます。",
-    "group": "action",
-    "offset": 10,
-    "answer": "deliver"
-  },
-  {
-    "word": "receive",
-    "meaning": "うけとる",
-    "example": "You will receive a letter soon.",
-    "translation": "もうすぐ てがみを うけとります。",
-    "group": "action",
+    "word": "leaf",
+    "meaning": "はっぱ",
+    "example": "A yellow leaf falls from the tree.",
+    "translation": "きいろい はっぱが きから おちます。",
+    "group": "nature",
     "offset": 9,
-    "answer": "receive"
+    "answer": "leaf"
   },
   {
-    "word": "gather",
+    "word": "seed",
+    "meaning": "たね",
+    "example": "Plant a seed in the soil.",
+    "translation": "つちに たねを うえてね。",
+    "group": "nature",
+    "offset": 8,
+    "answer": "seed"
+  },
+  {
+    "word": "cloud",
+    "meaning": "くも",
+    "example": "A white cloud floats in the sky.",
+    "translation": "しろい くもが そらに うかんでいます。",
+    "group": "nature",
+    "offset": 8,
+    "answer": "cloud"
+  },
+  {
+    "word": "rain",
+    "meaning": "あめ",
+    "example": "The rain makes the ground wet.",
+    "translation": "あめで じめんが ぬれます。",
+    "group": "nature",
+    "offset": 4,
+    "answer": "rain"
+  },
+  {
+    "word": "snow",
+    "meaning": "ゆき",
+    "example": "We make a snowman in the snow.",
+    "translation": "ゆきで ゆきだるまを つくります。",
+    "group": "nature",
+    "offset": 25,
+    "answer": "snow"
+  },
+  {
+    "word": "wind",
+    "meaning": "かぜ",
+    "example": "The wind blows the leaves away.",
+    "translation": "かぜが はっぱを ふきとばします。",
+    "group": "nature",
+    "offset": 4,
+    "answer": "wind"
+  },
+  {
+    "word": "storm",
+    "meaning": "あらし",
+    "example": "The storm brings strong winds and rain.",
+    "translation": "あらしは つよい かぜと あめを もたらします。",
+    "group": "nature",
+    "offset": 4,
+    "answer": "storm"
+  },
+  {
+    "word": "rainbow",
+    "meaning": "にじ",
+    "example": "A rainbow appears after the rain.",
+    "translation": "あめの あとに にじが でます。",
+    "group": "nature",
+    "offset": 2,
+    "answer": "rainbow"
+  },
+  {
+    "word": "rock",
+    "meaning": "いわ",
+    "example": "A lizard is sitting on a rock.",
+    "translation": "トカゲが いわの うえに います。",
+    "group": "nature",
+    "offset": 25,
+    "answer": "rock"
+  },
+  {
+    "word": "grass",
+    "meaning": "くさ",
+    "example": "The rabbit eats green grass.",
+    "translation": "うさぎは みどりの くさを たべます。",
+    "group": "nature",
+    "offset": 22,
+    "answer": "grass"
+  },
+  {
+    "word": "wake up",
+    "meaning": "めを さます",
+    "example": "I wake up at seven every morning.",
+    "translation": "まいあさ 7じに めを さまします。",
+    "group": "daily_action",
+    "offset": 2,
+    "answer": "wake up"
+  },
+  {
+    "word": "brush",
+    "meaning": "みがく",
+    "example": "I brush my teeth before bed.",
+    "translation": "ねる まえに はを みがきます。",
+    "group": "daily_action",
+    "offset": 2,
+    "answer": "brush"
+  },
+  {
+    "word": "wash",
+    "meaning": "あらう",
+    "example": "Please wash your hands with soap.",
+    "translation": "せっけんで てを あらってね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "wash"
+  },
+  {
+    "word": "get dressed",
+    "meaning": "ふくを きる",
+    "example": "I get dressed before breakfast.",
+    "translation": "あさごはんの まえに ふくを きます。",
+    "group": "daily_action",
+    "offset": 2,
+    "answer": "get dressed"
+  },
+  {
+    "word": "eat",
+    "meaning": "たべる",
+    "example": "We eat lunch at noon.",
+    "translation": "12じに おひるごはんを たべます。",
+    "group": "daily_action",
+    "offset": 3,
+    "answer": "eat"
+  },
+  {
+    "word": "drink",
+    "meaning": "のむ",
+    "example": "I drink water after running.",
+    "translation": "はしった あとに みずを のみます。",
+    "group": "daily_action",
+    "offset": 2,
+    "answer": "drink"
+  },
+  {
+    "word": "cook",
+    "meaning": "りょうりする",
+    "example": "We cook dinner together.",
+    "translation": "いっしょに ばんごはんを りょうりします。",
+    "group": "daily_action",
+    "offset": 3,
+    "answer": "cook"
+  },
+  {
+    "word": "clean",
+    "meaning": "そうじする",
+    "example": "Please clean your room.",
+    "translation": "へやを そうじしてね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "clean"
+  },
+  {
+    "word": "carry",
+    "meaning": "はこぶ",
+    "example": "Can you carry this heavy box?",
+    "translation": "この おもい はこを はこべる？",
+    "group": "daily_action",
+    "offset": 8,
+    "answer": "carry"
+  },
+  {
+    "word": "open",
+    "meaning": "あける",
+    "example": "Please open the window.",
+    "translation": "まどを あけてね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "open"
+  },
+  {
+    "word": "close",
+    "meaning": "しめる",
+    "example": "Remember to close the door.",
+    "translation": "わすれずに ドアを しめてね。",
+    "group": "daily_action",
+    "offset": 12,
+    "answer": "close"
+  },
+  {
+    "word": "turn on",
+    "meaning": "つける",
+    "example": "Please turn on the light.",
+    "translation": "でんきを つけてね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "turn on"
+  },
+  {
+    "word": "turn off",
+    "meaning": "けす",
+    "example": "Please turn off the TV.",
+    "translation": "テレビを けしてね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "turn off"
+  },
+  {
+    "word": "put",
+    "meaning": "おく",
+    "example": "Please put the cup on the table.",
+    "translation": "コップを テーブルに おいてね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "put"
+  },
+  {
+    "word": "take",
+    "meaning": "もっていく",
+    "example": "Please take your umbrella with you.",
+    "translation": "かさを もっていってね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "take"
+  },
+  {
+    "word": "find",
+    "meaning": "みつける",
+    "example": "Can you find your shoes?",
+    "translation": "くつを みつけられる？",
+    "group": "daily_action",
+    "offset": 8,
+    "answer": "find"
+  },
+  {
+    "word": "lose",
+    "meaning": "なくす",
+    "example": "Try not to lose your key.",
+    "translation": "かぎを なくさないように してね。",
+    "group": "daily_action",
+    "offset": 11,
+    "answer": "lose"
+  },
+  {
+    "word": "wait",
+    "meaning": "まつ",
+    "example": "Please wait for the bus.",
+    "translation": "バスを まってね。",
+    "group": "daily_action",
+    "offset": 7,
+    "answer": "wait"
+  },
+  {
+    "word": "help",
+    "meaning": "てつだう",
+    "example": "I help my mom in the kitchen.",
+    "translation": "だいどころで おかあさんを てつだいます。",
+    "group": "daily_action",
+    "offset": 2,
+    "answer": "help"
+  },
+  {
+    "word": "share",
+    "meaning": "わけあう",
+    "example": "We share the cookies with our friends.",
+    "translation": "ともだちと クッキーを わけあいます。",
+    "group": "daily_action",
+    "offset": 3,
+    "answer": "share"
+  },
+  {
+    "word": "read",
+    "meaning": "よむ",
+    "example": "I read a book every night.",
+    "translation": "まいばん ほんを よみます。",
+    "group": "school_action",
+    "offset": 2,
+    "answer": "read"
+  },
+  {
+    "word": "write",
+    "meaning": "かく",
+    "example": "Please write your name here.",
+    "translation": "ここに なまえを かいてね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "write"
+  },
+  {
+    "word": "listen",
+    "meaning": "きく",
+    "example": "Please listen to the teacher.",
+    "translation": "せんせいの はなしを きいてね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "listen"
+  },
+  {
+    "word": "speak",
+    "meaning": "はなす",
+    "example": "Can you speak English?",
+    "translation": "えいごを はなせる？",
+    "group": "school_action",
+    "offset": 8,
+    "answer": "speak"
+  },
+  {
+    "word": "ask",
+    "meaning": "たずねる",
+    "example": "You can ask the teacher a question.",
+    "translation": "せんせいに しつもんしても いいよ。",
+    "group": "school_action",
+    "offset": 8,
+    "answer": "ask"
+  },
+  {
+    "word": "explain",
+    "meaning": "せつめいする",
+    "example": "Please explain how to play the game.",
+    "translation": "ゲームの あそびかたを せつめいしてね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "explain"
+  },
+  {
+    "word": "draw",
+    "meaning": "えを かく",
+    "example": "We draw pictures in art class.",
+    "translation": "ずこうの じゅぎょうで えを かきます。",
+    "group": "school_action",
+    "offset": 3,
+    "answer": "draw"
+  },
+  {
+    "word": "count",
+    "meaning": "かぞえる",
+    "example": "Can you count the apples?",
+    "translation": "りんごの かずを かぞえられる？",
+    "group": "school_action",
+    "offset": 8,
+    "answer": "count"
+  },
+  {
+    "word": "choose",
+    "meaning": "えらぶ",
+    "example": "Please choose the correct answer.",
+    "translation": "ただしい こたえを えらんでね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "choose"
+  },
+  {
+    "word": "circle",
+    "meaning": "まるで かこむ",
+    "example": "Please circle the correct word.",
+    "translation": "ただしい たんごを まるで かこんでね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "circle"
+  },
+  {
+    "word": "match",
+    "meaning": "くみあわせる",
+    "example": "Please match each word to its picture.",
+    "translation": "たんごと えを くみあわせてね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "match"
+  },
+  {
+    "word": "finish",
+    "meaning": "おわらせる",
+    "example": "Let's finish our homework before dinner.",
+    "translation": "ばんごはんの まえに しゅくだいを おわらせよう。",
+    "group": "school_action",
+    "offset": 6,
+    "answer": "finish"
+  },
+  {
+    "word": "start",
+    "meaning": "はじめる",
+    "example": "We start school at eight.",
+    "translation": "がっこうは 8じに はじまります。",
+    "group": "school_action",
+    "offset": 3,
+    "answer": "start"
+  },
+  {
+    "word": "practice",
+    "meaning": "れんしゅうする",
+    "example": "I practice the piano every day.",
+    "translation": "まいにち ピアノを れんしゅうします。",
+    "group": "school_action",
+    "offset": 2,
+    "answer": "practice"
+  },
+  {
+    "word": "remember",
+    "meaning": "おぼえている",
+    "example": "Do you remember my name?",
+    "translation": "わたしの なまえを おぼえている？",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "remember"
+  },
+  {
+    "word": "forget",
+    "meaning": "わすれる",
+    "example": "Don't forget your lunch box.",
+    "translation": "おべんとうを わすれないでね。",
+    "group": "school_action",
+    "offset": 6,
+    "answer": "forget"
+  },
+  {
+    "word": "borrow",
+    "meaning": "かりる",
+    "example": "May I borrow your pencil?",
+    "translation": "えんぴつを かりても いい？",
+    "group": "school_action",
+    "offset": 6,
+    "answer": "borrow"
+  },
+  {
+    "word": "return",
+    "meaning": "かえす",
+    "example": "Please return the book to the library.",
+    "translation": "ほんを としょかんに かえしてね。",
+    "group": "school_action",
+    "offset": 7,
+    "answer": "return"
+  },
+  {
+    "word": "collect",
     "meaning": "あつめる",
-    "example": "Let's gather dry leaves.",
-    "translation": "かわいた はっぱを あつめよう。",
-    "group": "action",
-    "offset": 6,
-    "answer": "gather"
+    "example": "We collect leaves for our project.",
+    "translation": "さくひんの ために はっぱを あつめます。",
+    "group": "school_action",
+    "offset": 3,
+    "answer": "collect"
   },
   {
-    "word": "reduce",
-    "meaning": "へらす",
-    "example": "We should reduce waste.",
-    "translation": "ごみを へらしましょう。",
-    "group": "action",
-    "offset": 10,
-    "answer": "reduce"
-  },
-  {
-    "word": "increase",
-    "meaning": "ふやす",
-    "example": "Let's increase the number of chairs.",
-    "translation": "いすの かずを ふやそう。",
-    "group": "action",
-    "offset": 6,
-    "answer": "increase"
-  },
-  {
-    "word": "escape",
-    "meaning": "にげだす",
-    "example": "The rabbit tried to escape.",
-    "translation": "ウサギは にげだそうと しました。",
-    "group": "action",
-    "offset": 20,
-    "answer": "escape"
-  },
-  {
-    "word": "continue",
-    "meaning": "つづける",
-    "example": "Please continue reading the story.",
-    "translation": "おはなしを つづけて よんでね。",
-    "group": "action",
+    "word": "check",
+    "meaning": "たしかめる",
+    "example": "Please check your answers.",
+    "translation": "こたえを たしかめてね。",
+    "group": "school_action",
     "offset": 7,
-    "answer": "continue"
+    "answer": "check"
   },
   {
-    "word": "participate",
+    "word": "walk",
+    "meaning": "あるく",
+    "example": "We walk to school together.",
+    "translation": "いっしょに がっこうまで あるきます。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "walk"
+  },
+  {
+    "word": "run",
+    "meaning": "はしる",
+    "example": "I can run very fast.",
+    "translation": "とても はやく はしれます。",
+    "group": "movement",
+    "offset": 6,
+    "answer": "run"
+  },
+  {
+    "word": "jump",
+    "meaning": "とぶ・とびはねる",
+    "example": "Can you jump over the line?",
+    "translation": "せんを とびこえられる？",
+    "group": "movement",
+    "offset": 8,
+    "answer": "jump"
+  },
+  {
+    "word": "climb",
+    "meaning": "のぼる",
+    "example": "We climb the stairs to our classroom.",
+    "translation": "きょうしつまで かいだんを のぼります。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "climb"
+  },
+  {
+    "word": "swim",
+    "meaning": "およぐ",
+    "example": "The fish swim in the pond.",
+    "translation": "さかなは いけで およぎます。",
+    "group": "movement",
+    "offset": 9,
+    "answer": "swim"
+  },
+  {
+    "word": "ride",
+    "meaning": "のる",
+    "example": "I ride my bike to the park.",
+    "translation": "じてんしゃに のって こうえんへ いきます。",
+    "group": "movement",
+    "offset": 2,
+    "answer": "ride"
+  },
+  {
+    "word": "drive",
+    "meaning": "うんてんする",
+    "example": "My dad can drive a car.",
+    "translation": "おとうさんは くるまを うんてんできます。",
+    "group": "movement",
+    "offset": 11,
+    "answer": "drive"
+  },
+  {
+    "word": "travel",
+    "meaning": "りょこうする",
+    "example": "We travel by train in summer.",
+    "translation": "なつに でんしゃで りょこうします。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "travel"
+  },
+  {
+    "word": "visit",
+    "meaning": "たずねる・ほうもんする",
+    "example": "We visit Grandma on Sundays.",
+    "translation": "にちようびに おばあさんを たずねます。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "visit"
+  },
+  {
+    "word": "arrive",
+    "meaning": "とうちゃくする",
+    "example": "We arrive at school before nine.",
+    "translation": "9じの まえに がっこうに とうちゃくします。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "arrive"
+  },
+  {
+    "word": "leave",
+    "meaning": "しゅっぱつする",
+    "example": "We leave home at seven.",
+    "translation": "7じに いえを しゅっぱつします。",
+    "group": "movement",
+    "offset": 3,
+    "answer": "leave"
+  },
+  {
+    "word": "follow",
+    "meaning": "ついていく",
+    "example": "Please follow me to the classroom.",
+    "translation": "きょうしつまで わたしに ついてきてね。",
+    "group": "movement",
+    "offset": 7,
+    "answer": "follow"
+  },
+  {
+    "word": "cross",
+    "meaning": "わたる",
+    "example": "Look both ways before you cross the street.",
+    "translation": "みちを わたる まえに りょうほうを みてね。",
+    "group": "movement",
+    "offset": 26,
+    "answer": "cross"
+  },
+  {
+    "word": "stop",
+    "meaning": "とまる",
+    "example": "Please stop at the red light.",
+    "translation": "あかしんごうで とまってね。",
+    "group": "movement",
+    "offset": 7,
+    "answer": "stop"
+  },
+  {
+    "word": "move",
+    "meaning": "うごかす",
+    "example": "Can you move this chair?",
+    "translation": "この いすを うごかせる？",
+    "group": "movement",
+    "offset": 8,
+    "answer": "move"
+  },
+  {
+    "word": "push",
+    "meaning": "おす",
+    "example": "Push the button to open the door.",
+    "translation": "ドアを あけるために ボタンを おしてね。",
+    "group": "movement",
+    "offset": 0,
+    "answer": "Push"
+  },
+  {
+    "word": "pull",
+    "meaning": "ひく",
+    "example": "Pull the rope gently.",
+    "translation": "ロープを ゆっくり ひいてね。",
+    "group": "movement",
+    "offset": 0,
+    "answer": "Pull"
+  },
+  {
+    "word": "meet",
+    "meaning": "あう",
+    "example": "I meet my friends at the park.",
+    "translation": "こうえんで ともだちに あいます。",
+    "group": "movement",
+    "offset": 2,
+    "answer": "meet"
+  },
+  {
+    "word": "invite",
+    "meaning": "さそう",
+    "example": "I want to invite you to my party.",
+    "translation": "わたしの パーティーに さそいたいです。",
+    "group": "movement",
+    "offset": 10,
+    "answer": "invite"
+  },
+  {
+    "word": "join",
     "meaning": "さんかする",
-    "example": "Would you like to participate in the race?",
-    "translation": "レースに さんかしたい？",
-    "group": "action",
-    "offset": 18,
-    "answer": "participate"
+    "example": "Can I join your game?",
+    "translation": "ゲームに さんかしても いい？",
+    "group": "movement",
+    "offset": 6,
+    "answer": "join"
   },
   {
-    "word": "available",
-    "meaning": "りようできる",
-    "example": "Is this seat available?",
-    "translation": "この せきは りようできますか？",
+    "word": "easy",
+    "meaning": "かんたんな",
+    "example": "This question is easy.",
+    "translation": "この もんだいは かんたんです。",
+    "group": "adjective",
+    "offset": 17,
+    "answer": "easy"
+  },
+  {
+    "word": "difficult",
+    "meaning": "むずかしい",
+    "example": "This puzzle is difficult.",
+    "translation": "この パズルは むずかしいです。",
+    "group": "adjective",
+    "offset": 15,
+    "answer": "difficult"
+  },
+  {
+    "word": "empty",
+    "meaning": "からっぽの",
+    "example": "The box is empty.",
+    "translation": "はこは からっぽです。",
+    "group": "adjective",
+    "offset": 11,
+    "answer": "empty"
+  },
+  {
+    "word": "full",
+    "meaning": "いっぱいの",
+    "example": "The glass is full of water.",
+    "translation": "コップは みずで いっぱいです。",
     "group": "adjective",
     "offset": 13,
-    "answer": "available"
+    "answer": "full"
   },
   {
-    "word": "necessary",
-    "meaning": "ひつような",
-    "example": "A passport is necessary for this trip.",
-    "translation": "この りょこうには パスポートが ひつようです。",
+    "word": "dirty",
+    "meaning": "よごれた",
+    "example": "My shoes are dirty.",
+    "translation": "くつが よごれています。",
+    "group": "adjective",
+    "offset": 13,
+    "answer": "dirty"
+  },
+  {
+    "word": "wet",
+    "meaning": "ぬれた",
+    "example": "My socks are wet.",
+    "translation": "くつしたが ぬれています。",
+    "group": "adjective",
+    "offset": 13,
+    "answer": "wet"
+  },
+  {
+    "word": "dry",
+    "meaning": "かわいた",
+    "example": "The towel is dry.",
+    "translation": "タオルは かわいています。",
+    "group": "adjective",
+    "offset": 13,
+    "answer": "dry"
+  },
+  {
+    "word": "loud",
+    "meaning": "おとが おおきい",
+    "example": "The music is too loud.",
+    "translation": "おんがくの おとが おおきすぎます。",
+    "group": "adjective",
+    "offset": 17,
+    "answer": "loud"
+  },
+  {
+    "word": "quiet",
+    "meaning": "しずかな",
+    "example": "The library is quiet.",
+    "translation": "としょかんは しずかです。",
+    "group": "adjective",
+    "offset": 15,
+    "answer": "quiet"
+  },
+  {
+    "word": "cold",
+    "meaning": "つめたい・さむい",
+    "example": "The water is cold.",
+    "translation": "みずが つめたいです。",
+    "group": "adjective",
+    "offset": 13,
+    "answer": "cold"
+  },
+  {
+    "word": "hot",
+    "meaning": "あつい",
+    "example": "The soup is very hot.",
+    "translation": "スープは とても あついです。",
+    "group": "adjective",
+    "offset": 17,
+    "answer": "hot"
+  },
+  {
+    "word": "tall",
+    "meaning": "せが たかい",
+    "example": "My brother is tall.",
+    "translation": "おにいさんは せが たかいです。",
     "group": "adjective",
     "offset": 14,
-    "answer": "necessary"
+    "answer": "tall"
   },
   {
-    "word": "possible",
-    "meaning": "かのうな",
-    "example": "Is it possible to finish today?",
-    "translation": "きょう おわらせることは かのうですか？",
+    "word": "short",
+    "meaning": "みじかい",
+    "example": "The pencil is short.",
+    "translation": "えんぴつは みじかいです。",
     "group": "adjective",
-    "offset": 6,
-    "answer": "possible"
+    "offset": 14,
+    "answer": "short"
   },
   {
-    "word": "similar",
-    "meaning": "にている",
-    "example": "These two bags look similar.",
-    "translation": "この 2つの かばんは にています。",
+    "word": "heavy",
+    "meaning": "おもい",
+    "example": "This box is heavy.",
+    "translation": "この はこは おもいです。",
+    "group": "adjective",
+    "offset": 12,
+    "answer": "heavy"
+  },
+  {
+    "word": "light",
+    "meaning": "かるい",
+    "example": "The feather is light.",
+    "translation": "はねは かるいです。",
+    "group": "adjective",
+    "offset": 15,
+    "answer": "light"
+  },
+  {
+    "word": "fast",
+    "meaning": "はやい",
+    "example": "That rabbit is very fast.",
+    "translation": "あの うさぎは とても はやいです。",
     "group": "adjective",
     "offset": 20,
-    "answer": "similar"
+    "answer": "fast"
   },
   {
-    "word": "ordinary",
-    "meaning": "ふつうの",
-    "example": "It was an ordinary school day.",
-    "translation": "それは ふつうの がっこうの ひでした。",
-    "group": "adjective",
-    "offset": 10,
-    "answer": "ordinary"
-  },
-  {
-    "word": "unusual",
-    "meaning": "めずらしい",
-    "example": "We saw an unusual animal.",
-    "translation": "めずらしい どうぶつを みました。",
-    "group": "adjective",
-    "offset": 10,
-    "answer": "unusual"
-  },
-  {
-    "word": "common",
-    "meaning": "よく ある",
-    "example": "This is a common spelling mistake.",
-    "translation": "これは よく ある つづりの まちがいです。",
-    "group": "adjective",
-    "offset": 10,
-    "answer": "common"
-  },
-  {
-    "word": "rare",
-    "meaning": "ほとんど みられない",
-    "example": "This bird is very rare in our town.",
-    "translation": "この とりは わたしたちの まちでは ほとんど みられません。",
-    "group": "adjective",
-    "offset": 18,
-    "answer": "rare"
-  },
-  {
-    "word": "natural",
-    "meaning": "しぜんの",
-    "example": "The lake is a natural wonder.",
-    "translation": "その みずうみは しぜんの すばらしい けしきです。",
+    "word": "slow",
+    "meaning": "おそい",
+    "example": "The turtle is slow.",
+    "translation": "カメは おそいです。",
     "group": "adjective",
     "offset": 14,
-    "answer": "natural"
+    "answer": "slow"
   },
   {
-    "word": "artificial",
-    "meaning": "じんこうの",
-    "example": "The field has artificial grass.",
-    "translation": "グラウンドには じんこうの しばが あります。",
+    "word": "early",
+    "meaning": "はやい じかんの",
+    "example": "We took an early bus.",
+    "translation": "はやい じかんの バスに のりました。",
     "group": "adjective",
-    "offset": 14,
-    "answer": "artificial"
+    "offset": 11,
+    "answer": "early"
   },
   {
-    "word": "comfortable",
-    "meaning": "ここちよい",
-    "example": "This chair is very comfortable.",
-    "translation": "この いすは とても ここちよいです。",
+    "word": "late",
+    "meaning": "おくれた",
+    "example": "I am late for school.",
+    "translation": "がっこうに おくれました。",
     "group": "adjective",
-    "offset": 19,
-    "answer": "comfortable"
+    "offset": 5,
+    "answer": "late"
   },
   {
-    "word": "convenient",
-    "meaning": "べんりな",
-    "example": "The bus is a convenient way to travel.",
-    "translation": "バスは いどうするのに べんりな ほうほうです。",
+    "word": "different",
+    "meaning": "ちがう",
+    "example": "These two pictures are different.",
+    "translation": "この2つの えは ちがいます。",
     "group": "adjective",
+    "offset": 23,
+    "answer": "different"
+  },
+  {
+    "word": "above",
+    "meaning": "うえに",
+    "example": "The picture is hanging above the desk.",
+    "translation": "えが つくえの うえに かかっています。",
+    "group": "position",
+    "offset": 23,
+    "answer": "above"
+  },
+  {
+    "word": "below",
+    "meaning": "したに",
+    "example": "The shelf is below the window.",
+    "translation": "たなは まどの したに あります。",
+    "group": "position",
     "offset": 13,
-    "answer": "convenient"
+    "answer": "below"
   },
   {
-    "word": "dangerous",
-    "meaning": "きけんな",
-    "example": "It is dangerous to play in the road.",
-    "translation": "どうろで あそぶのは きけんです。",
-    "group": "adjective",
-    "offset": 6,
-    "answer": "dangerous"
+    "word": "beside",
+    "meaning": "となりに",
+    "example": "The bag is beside the chair.",
+    "translation": "かばんは いすの となりに あります。",
+    "group": "position",
+    "offset": 11,
+    "answer": "beside"
   },
   {
-    "word": "safe",
-    "meaning": "あんぜんな",
-    "example": "This is a safe place to swim.",
-    "translation": "ここは あんぜんに およげる ばしょです。",
-    "group": "adjective",
-    "offset": 10,
-    "answer": "safe"
+    "word": "between",
+    "meaning": "あいだに",
+    "example": "The ball is between two boxes.",
+    "translation": "ボールは 2つの はこの あいだに あります。",
+    "group": "position",
+    "offset": 12,
+    "answer": "between"
   },
   {
-    "word": "crowded",
-    "meaning": "こみあった",
-    "example": "The train was crowded this morning.",
-    "translation": "けさの でんしゃは こみあっていました。",
-    "group": "adjective",
-    "offset": 14,
-    "answer": "crowded"
+    "word": "behind",
+    "meaning": "うしろに",
+    "example": "The dog is behind the tree.",
+    "translation": "いぬは きの うしろに います。",
+    "group": "position",
+    "offset": 11,
+    "answer": "behind"
   },
   {
-    "word": "narrow",
-    "meaning": "はばが せまい",
-    "example": "We walked along a narrow path.",
-    "translation": "はばの せまい みちを あるきました。",
-    "group": "adjective",
-    "offset": 18,
-    "answer": "narrow"
+    "word": "in front of",
+    "meaning": "まえに",
+    "example": "The bike is in front of the house.",
+    "translation": "じてんしゃは いえの まえに あります。",
+    "group": "position",
+    "offset": 12,
+    "answer": "in front of"
   },
   {
-    "word": "smooth",
-    "meaning": "なめらかな",
-    "example": "The stone has a smooth surface.",
-    "translation": "この いしの ひょうめんは なめらかです。",
-    "group": "adjective",
+    "word": "across from",
+    "meaning": "むかいに",
+    "example": "The library is across from the school.",
+    "translation": "としょかんは がっこうの むかいに あります。",
+    "group": "position",
+    "offset": 15,
+    "answer": "across from"
+  },
+  {
+    "word": "near",
+    "meaning": "ちかくに",
+    "example": "We live near the park.",
+    "translation": "こうえんの ちかくに すんでいます。",
+    "group": "position",
+    "offset": 8,
+    "answer": "near"
+  },
+  {
+    "word": "far",
+    "meaning": "とおく",
+    "example": "The airport is far from here.",
+    "translation": "くうこうは ここから とおいです。",
+    "group": "position",
+    "offset": 15,
+    "answer": "far"
+  },
+  {
+    "word": "inside",
+    "meaning": "なかに",
+    "example": "The toys are inside the box.",
+    "translation": "おもちゃは はこの なかに あります。",
+    "group": "position",
+    "offset": 13,
+    "answer": "inside"
+  },
+  {
+    "word": "outside",
+    "meaning": "そとに",
+    "example": "The children are playing outside.",
+    "translation": "こどもたちは そとで あそんでいます。",
+    "group": "position",
+    "offset": 25,
+    "answer": "outside"
+  },
+  {
+    "word": "around",
+    "meaning": "まわりに",
+    "example": "We walk around the lake.",
+    "translation": "みずうみの まわりを あるきます。",
+    "group": "position",
+    "offset": 8,
+    "answer": "around"
+  },
+  {
+    "word": "before",
+    "meaning": "より まえに",
+    "example": "Wash your hands before lunch.",
+    "translation": "おひるごはんの まえに てを あらってね。",
+    "group": "time",
     "offset": 16,
-    "answer": "smooth"
+    "answer": "before"
   },
   {
-    "word": "rough",
-    "meaning": "ざらざらした",
-    "example": "The wall feels rough.",
-    "translation": "かべは さわると ざらざらしています。",
-    "group": "adjective",
-    "offset": 15,
-    "answer": "rough"
+    "word": "after",
+    "meaning": "の あとに",
+    "example": "We play after school.",
+    "translation": "がっこうの あとに あそびます。",
+    "group": "time",
+    "offset": 8,
+    "answer": "after"
   },
   {
-    "word": "fragile",
-    "meaning": "こわれやすい",
-    "example": "Be careful with this fragile glass.",
-    "translation": "こわれやすい ガラスに きを つけてね。",
-    "group": "adjective",
-    "offset": 21,
-    "answer": "fragile"
+    "word": "first",
+    "meaning": "さいしょに",
+    "example": "First, write your name.",
+    "translation": "さいしょに なまえを かいてね。",
+    "group": "time",
+    "offset": 0,
+    "answer": "First"
   },
   {
-    "word": "valuable",
-    "meaning": "かちの ある",
-    "example": "This is a valuable old painting.",
-    "translation": "これは かちの ある ふるい えです。",
-    "group": "adjective",
-    "offset": 10,
-    "answer": "valuable"
+    "word": "last",
+    "meaning": "さいごに",
+    "example": "I was last in line.",
+    "translation": "わたしは れつの さいごでした。",
+    "group": "time",
+    "offset": 6,
+    "answer": "last"
   },
   {
-    "word": "curious",
-    "meaning": "しりたがっている",
-    "example": "I am curious about how birds fly.",
-    "translation": "とりが どうやって とぶのか しりたいです。",
-    "group": "feelings",
-    "offset": 5,
-    "answer": "curious"
+    "word": "today",
+    "meaning": "きょう",
+    "example": "We have music class today.",
+    "translation": "きょうは おんがくの じゅぎょうが あります。",
+    "group": "time",
+    "offset": 20,
+    "answer": "today"
   },
   {
-    "word": "confident",
-    "meaning": "じしんが ある",
-    "example": "She feels confident before the race.",
-    "translation": "かのじょは レースの まえに じしんが あります。",
-    "group": "feelings",
-    "offset": 10,
-    "answer": "confident"
+    "word": "tomorrow",
+    "meaning": "あした",
+    "example": "We will visit the zoo tomorrow.",
+    "translation": "あした どうぶつえんに いきます。",
+    "group": "time",
+    "offset": 22,
+    "answer": "tomorrow"
   },
   {
-    "word": "proud",
-    "meaning": "ほこらしい",
-    "example": "I am proud of my little brother.",
-    "translation": "わたしは おとうとを ほこらしく おもいます。",
-    "group": "feelings",
-    "offset": 5,
-    "answer": "proud"
+    "word": "yesterday",
+    "meaning": "きのう",
+    "example": "We played soccer yesterday.",
+    "translation": "きのう サッカーを しました。",
+    "group": "time",
+    "offset": 17,
+    "answer": "yesterday"
   },
   {
-    "word": "nervous",
-    "meaning": "きんちょうした",
-    "example": "He feels nervous before the speech.",
-    "translation": "かれは スピーチの まえに きんちょうしています。",
-    "group": "feelings",
+    "word": "soon",
+    "meaning": "もうすぐ",
+    "example": "The bus will come soon.",
+    "translation": "バスが もうすぐ きます。",
+    "group": "time",
+    "offset": 18,
+    "answer": "soon"
+  },
+  {
+    "word": "teacher",
+    "meaning": "せんせい",
+    "example": "Our teacher reads a story to us.",
+    "translation": "せんせいが おはなしを よんでくれます。",
+    "group": "people",
+    "offset": 4,
+    "answer": "teacher"
+  },
+  {
+    "word": "student",
+    "meaning": "せいと",
+    "example": "She is a student at this school.",
+    "translation": "かのじょは この がっこうの せいとです。",
+    "group": "people",
     "offset": 9,
-    "answer": "nervous"
+    "answer": "student"
   },
   {
-    "word": "embarrassed",
-    "meaning": "はずかしい",
-    "example": "I felt embarrassed when I forgot my words.",
-    "translation": "いう ことばを わすれて はずかしかったです。",
-    "group": "feelings",
-    "offset": 7,
-    "answer": "embarrassed"
+    "word": "classmate",
+    "meaning": "クラスメート",
+    "example": "My classmate sits next to me.",
+    "translation": "クラスメートは わたしの となりに すわっています。",
+    "group": "people",
+    "offset": 3,
+    "answer": "classmate"
   },
   {
-    "word": "disappointed",
-    "meaning": "がっかりした",
-    "example": "She was disappointed when the game was canceled.",
-    "translation": "ゲームが ちゅうしになって かのじょは がっかりしました。",
-    "group": "feelings",
+    "word": "neighbor",
+    "meaning": "きんじょの ひと",
+    "example": "Our neighbor has a friendly dog.",
+    "translation": "きんじょの ひとは ひとなつっこい いぬを かっています。",
+    "group": "people",
+    "offset": 4,
+    "answer": "neighbor"
+  },
+  {
+    "word": "nurse",
+    "meaning": "かんごし",
+    "example": "The nurse helps sick people.",
+    "translation": "かんごしさんは びょうきの ひとを たすけます。",
+    "group": "people",
+    "offset": 4,
+    "answer": "nurse"
+  },
+  {
+    "word": "doctor",
+    "meaning": "いしゃ",
+    "example": "The doctor checks my ears.",
+    "translation": "おいしゃさんは わたしの みみを しらべます。",
+    "group": "people",
+    "offset": 4,
+    "answer": "doctor"
+  },
+  {
+    "word": "driver",
+    "meaning": "うんてんしゅ",
+    "example": "The bus driver opens the door.",
+    "translation": "バスの うんてんしゅが ドアを あけます。",
+    "group": "people",
     "offset": 8,
-    "answer": "disappointed"
+    "answer": "driver"
   },
   {
-    "word": "confused",
-    "meaning": "こんらんした",
-    "example": "I am confused by these instructions.",
-    "translation": "この しじを よんで こんらんしています。",
+    "word": "farmer",
+    "meaning": "のうかの ひと",
+    "example": "The farmer grows vegetables.",
+    "translation": "のうかの ひとが やさいを そだてます。",
+    "group": "people",
+    "offset": 4,
+    "answer": "farmer"
+  },
+  {
+    "word": "chef",
+    "meaning": "りょうりにん",
+    "example": "The chef makes delicious soup.",
+    "translation": "りょうりにんが おいしい スープを つくります。",
+    "group": "people",
+    "offset": 4,
+    "answer": "chef"
+  },
+  {
+    "word": "firefighter",
+    "meaning": "しょうぼうし",
+    "example": "The firefighter helps put out fires.",
+    "translation": "しょうぼうしは かじの ひを けします。",
+    "group": "people",
+    "offset": 4,
+    "answer": "firefighter"
+  },
+  {
+    "word": "friend",
+    "meaning": "ともだち",
+    "example": "My friend is coming to my house.",
+    "translation": "ともだちが わたしの いえに きます。",
+    "group": "people",
+    "offset": 3,
+    "answer": "friend"
+  },
+  {
+    "word": "family",
+    "meaning": "かぞく",
+    "example": "My family eats dinner together.",
+    "translation": "かぞくで いっしょに ばんごはんを たべます。",
+    "group": "people",
+    "offset": 3,
+    "answer": "family"
+  },
+  {
+    "word": "parents",
+    "meaning": "りょうしん",
+    "example": "My parents are at home.",
+    "translation": "りょうしんは いえに います。",
+    "group": "people",
+    "offset": 3,
+    "answer": "parents"
+  },
+  {
+    "word": "child",
+    "meaning": "こども",
+    "example": "The child is playing with blocks.",
+    "translation": "こどもが つみきで あそんでいます。",
+    "group": "people",
+    "offset": 4,
+    "answer": "child"
+  },
+  {
+    "word": "happy",
+    "meaning": "うれしい",
+    "example": "I am happy to see you.",
+    "translation": "あなたに あえて うれしいです。",
     "group": "feelings",
     "offset": 5,
-    "answer": "confused"
+    "answer": "happy"
   },
   {
-    "word": "relieved",
-    "meaning": "ほっとした",
-    "example": "We were relieved to find our dog.",
-    "translation": "いぬが みつかって ほっとしました。",
-    "group": "feelings",
-    "offset": 8,
-    "answer": "relieved"
-  },
-  {
-    "word": "grateful",
-    "meaning": "かんしゃしている",
-    "example": "I am grateful for your help.",
-    "translation": "てつだってくれて かんしゃしています。",
-    "group": "feelings",
-    "offset": 5,
-    "answer": "grateful"
-  },
-  {
-    "word": "lonely",
-    "meaning": "さびしい",
-    "example": "The boy felt lonely without his friends.",
-    "translation": "ともだちが いなくて おとこのこは さびしかったです。",
-    "group": "feelings",
-    "offset": 13,
-    "answer": "lonely"
-  },
-  {
-    "word": "patient",
-    "meaning": "がまんづよい",
-    "example": "Please be patient while you wait.",
-    "translation": "まっている あいだ がまんづよく いてね。",
+    "word": "sad",
+    "meaning": "かなしい",
+    "example": "She feels sad when her pet is sick.",
+    "translation": "ペットが びょうきだと かのじょは かなしいです。",
     "group": "feelings",
     "offset": 10,
-    "answer": "patient"
+    "answer": "sad"
   },
   {
-    "word": "generous",
-    "meaning": "きまえが よい",
-    "example": "She is generous with her snacks.",
-    "translation": "かのじょは きまえよく おやつを わけてくれます。",
+    "word": "excited",
+    "meaning": "わくわくした",
+    "example": "I am excited about the school trip.",
+    "translation": "えんそくが たのしみで わくわくしています。",
     "group": "feelings",
-    "offset": 7,
-    "answer": "generous"
+    "offset": 5,
+    "answer": "excited"
   },
   {
-    "word": "honest",
-    "meaning": "しょうじきな",
-    "example": "An honest person tells the truth.",
-    "translation": "しょうじきな ひとは ほんとうの ことを いいます。",
+    "word": "tired",
+    "meaning": "つかれた",
+    "example": "I am tired after playing soccer.",
+    "translation": "サッカーを した あとで つかれています。",
     "group": "feelings",
-    "offset": 3,
-    "answer": "honest"
+    "offset": 5,
+    "answer": "tired"
   },
   {
-    "word": "polite",
-    "meaning": "れいぎただしい",
-    "example": "It is polite to say thank you.",
-    "translation": "ありがとうと いうのは れいぎただしい ことです。",
+    "word": "surprised",
+    "meaning": "びっくりした",
+    "example": "He is surprised by the gift.",
+    "translation": "かれは プレゼントに びっくりしました。",
     "group": "feelings",
     "offset": 6,
-    "answer": "polite"
+    "answer": "surprised"
   },
   {
-    "word": "responsible",
-    "meaning": "せきにんかんが ある",
-    "example": "A responsible person keeps promises.",
-    "translation": "せきにんかんの ある ひとは やくそくを まもります。",
+    "word": "worried",
+    "meaning": "しんぱいした",
+    "example": "I am worried about my sick dog.",
+    "translation": "びょうきの いぬが しんぱいです。",
     "group": "feelings",
-    "offset": 2,
-    "answer": "responsible"
-  },
-  {
-    "word": "independent",
-    "meaning": "じりつした",
-    "example": "She is becoming more independent.",
-    "translation": "かのじょは だんだん じりつしてきています。",
-    "group": "feelings",
-    "offset": 21,
-    "answer": "independent"
-  },
-  {
-    "word": "creative",
-    "meaning": "そうぞうりょくが ある",
-    "example": "He has many creative ideas.",
-    "translation": "かれには そうぞうりょくの ある アイデアが たくさん あります。",
-    "group": "feelings",
-    "offset": 12,
-    "answer": "creative"
-  },
-  {
-    "word": "brave",
-    "meaning": "ゆうきが ある",
-    "example": "The brave girl helped her friend.",
-    "translation": "ゆうきの ある おんなのこは ともだちを たすけました。",
-    "group": "feelings",
-    "offset": 4,
-    "answer": "brave"
-  },
-  {
-    "word": "calm",
-    "meaning": "おちついた",
-    "example": "Try to stay calm during the test.",
-    "translation": "テストの あいだは おちついて いようね。",
-    "group": "feelings",
-    "offset": 12,
-    "answer": "calm"
-  },
-  {
-    "word": "careless",
-    "meaning": "ふちゅういな",
-    "example": "A careless mistake cost me a point.",
-    "translation": "ふちゅういな まちがいで 1てん なくしました。",
-    "group": "feelings",
-    "offset": 2,
-    "answer": "careless"
-  },
-  {
-    "word": "recently",
-    "meaning": "さいきん",
-    "example": "I recently started learning French.",
-    "translation": "さいきん フランスごを ならいはじめました。",
-    "group": "time",
-    "offset": 2,
-    "answer": "recently"
-  },
-  {
-    "word": "usually",
-    "meaning": "たいてい",
-    "example": "We usually eat lunch at noon.",
-    "translation": "たいてい 12じに おひるごはんを たべます。",
-    "group": "time",
-    "offset": 3,
-    "answer": "usually"
-  },
-  {
-    "word": "occasionally",
-    "meaning": "ときどき",
-    "example": "We occasionally visit our cousins.",
-    "translation": "ときどき いとこに あいにいきます。",
-    "group": "time",
-    "offset": 3,
-    "answer": "occasionally"
-  },
-  {
-    "word": "immediately",
-    "meaning": "すぐに",
-    "example": "Please call me immediately.",
-    "translation": "すぐに でんわしてね。",
-    "group": "time",
-    "offset": 15,
-    "answer": "immediately"
-  },
-  {
-    "word": "eventually",
-    "meaning": "さいごには",
-    "example": "We eventually found the right path.",
-    "translation": "さいごには ただしい みちを みつけました。",
-    "group": "time",
-    "offset": 3,
-    "answer": "eventually"
-  },
-  {
-    "word": "suddenly",
-    "meaning": "とつぜん",
-    "example": "The door suddenly opened.",
-    "translation": "とつぜん ドアが あきました。",
-    "group": "time",
-    "offset": 9,
-    "answer": "suddenly"
-  },
-  {
-    "word": "gradually",
-    "meaning": "すこしずつ",
-    "example": "The sky gradually became darker.",
-    "translation": "そらが すこしずつ くらくなりました。",
-    "group": "time",
-    "offset": 8,
-    "answer": "gradually"
-  },
-  {
-    "word": "already",
-    "meaning": "すでに",
-    "example": "I have already finished my homework.",
-    "translation": "すでに しゅくだいを おわらせました。",
-    "group": "time",
-    "offset": 7,
-    "answer": "already"
-  },
-  {
-    "word": "still",
-    "meaning": "まだ",
-    "example": "She is still waiting for the bus.",
-    "translation": "かのじょは まだ バスを まっています。",
-    "group": "time",
-    "offset": 7,
-    "answer": "still"
-  },
-  {
-    "word": "almost",
-    "meaning": "ほとんど",
-    "example": "The glass is almost full.",
-    "translation": "コップは ほとんど いっぱいです。",
-    "group": "time",
-    "offset": 13,
-    "answer": "almost"
-  },
-  {
-    "word": "exactly",
-    "meaning": "ちょうど",
-    "example": "The meeting starts at exactly nine.",
-    "translation": "あつまりは ちょうど 9じに はじまります。",
-    "group": "time",
-    "offset": 22,
-    "answer": "exactly"
-  },
-  {
-    "word": "especially",
-    "meaning": "とくに",
-    "example": "I like fruit, especially strawberries.",
-    "translation": "くだものが すきで、とくに イチゴが すきです。",
-    "group": "time",
-    "offset": 14,
-    "answer": "especially"
-  },
-  {
-    "word": "instead",
-    "meaning": "かわりに",
-    "example": "Let's take the bus instead.",
-    "translation": "かわりに バスに のろう。",
-    "group": "time",
-    "offset": 19,
-    "answer": "instead"
-  },
-  {
-    "word": "together",
-    "meaning": "いっしょに",
-    "example": "We can finish this work together.",
-    "translation": "この しごとを いっしょに おわらせよう。",
-    "group": "time",
-    "offset": 24,
-    "answer": "together"
-  },
-  {
-    "word": "separately",
-    "meaning": "べつべつに",
-    "example": "Please pack the cups separately.",
-    "translation": "コップを べつべつに つつんでね。",
-    "group": "time",
-    "offset": 21,
-    "answer": "separately"
-  },
-  {
-    "word": "probably",
-    "meaning": "おそらく",
-    "example": "It will probably rain tomorrow.",
-    "translation": "あしたは おそらく あめが ふります。",
-    "group": "time",
-    "offset": 8,
-    "answer": "probably"
-  },
-  {
-    "word": "clearly",
-    "meaning": "はっきりと",
-    "example": "Please speak clearly.",
-    "translation": "はっきりと はなしてね。",
-    "group": "time",
-    "offset": 13,
-    "answer": "clearly"
-  },
-  {
-    "word": "carefully",
-    "meaning": "ちゅういぶかく",
-    "example": "Look carefully before you cross.",
-    "translation": "わたる まえに ちゅういぶかく みてね。",
-    "group": "time",
     "offset": 5,
-    "answer": "carefully"
-  },
-  {
-    "word": "quietly",
-    "meaning": "しずかに",
-    "example": "Please enter the room quietly.",
-    "translation": "しずかに へやに はいってね。",
-    "group": "time",
-    "offset": 22,
-    "answer": "quietly"
-  },
-  {
-    "word": "successfully",
-    "meaning": "うまく",
-    "example": "The team successfully completed the task.",
-    "translation": "チームは うまく かだいを おわらせました。",
-    "group": "time",
-    "offset": 9,
-    "answer": "successfully"
-  },
-  {
-    "word": "experience",
-    "meaning": "けいけん",
-    "example": "Camping was a new experience for me.",
-    "translation": "キャンプは わたしにとって あたらしい けいけんでした。",
-    "group": "abstract",
-    "offset": 18,
-    "answer": "experience"
-  },
-  {
-    "word": "opportunity",
-    "meaning": "きかい (チャンス)",
-    "example": "This is an opportunity to learn something new.",
-    "translation": "これは あたらしいことを まなぶ きかいです。",
-    "group": "abstract",
-    "offset": 11,
-    "answer": "opportunity"
-  },
-  {
-    "word": "challenge",
-    "meaning": "むずかしいことへの ちょうせん",
-    "example": "The long race was a big challenge.",
-    "translation": "ながい レースは おおきな ちょうせんでした。",
-    "group": "abstract",
-    "offset": 24,
-    "answer": "challenge"
-  },
-  {
-    "word": "achievement",
-    "meaning": "たっせいしたこと",
-    "example": "Finishing the book was a great achievement.",
-    "translation": "ほんを よみきったのは すばらしい たっせいでした。",
-    "group": "abstract",
-    "offset": 31,
-    "answer": "achievement"
-  },
-  {
-    "word": "goal",
-    "meaning": "もくひょう",
-    "example": "My goal is to swim fifty meters.",
-    "translation": "わたしの もくひょうは 50メートル およぐことです。",
-    "group": "abstract",
-    "offset": 3,
-    "answer": "goal"
-  },
-  {
-    "word": "effort",
-    "meaning": "どりょく",
-    "example": "Your effort made a difference.",
-    "translation": "あなたの どりょくで かわりました。",
-    "group": "abstract",
-    "offset": 5,
-    "answer": "effort"
-  },
-  {
-    "word": "success",
-    "meaning": "せいこう",
-    "example": "We celebrated the success of our team.",
-    "translation": "チームの せいこうを おいわいしました。",
-    "group": "abstract",
-    "offset": 18,
-    "answer": "success"
-  },
-  {
-    "word": "failure",
-    "meaning": "しっぱい",
-    "example": "We can learn from failure.",
-    "translation": "しっぱいから まなぶことが できます。",
-    "group": "abstract",
-    "offset": 18,
-    "answer": "failure"
-  },
-  {
-    "word": "decision",
-    "meaning": "けってい",
-    "example": "She made a decision to join the club.",
-    "translation": "かのじょは クラブに はいると けっていしました。",
-    "group": "abstract",
-    "offset": 11,
-    "answer": "decision"
-  },
-  {
-    "word": "opinion",
-    "meaning": "いけん",
-    "example": "What is your opinion about this book?",
-    "translation": "この ほんについての いけんを きかせてね。",
-    "group": "abstract",
-    "offset": 13,
-    "answer": "opinion"
-  },
-  {
-    "word": "choice",
-    "meaning": "せんたく",
-    "example": "It was a difficult choice.",
-    "translation": "むずかしい せんたくでした。",
-    "group": "abstract",
-    "offset": 19,
-    "answer": "choice"
-  },
-  {
-    "word": "advice",
-    "meaning": "じょげん",
-    "example": "My teacher gave me useful advice.",
-    "translation": "せんせいが やくだつ じょげんを くれました。",
-    "group": "abstract",
-    "offset": 26,
-    "answer": "advice"
-  },
-  {
-    "word": "solution",
-    "meaning": "かいけつほう",
-    "example": "We found a solution to the problem.",
-    "translation": "もんだいの かいけつほうを みつけました。",
-    "group": "abstract",
-    "offset": 11,
-    "answer": "solution"
-  },
-  {
-    "word": "difference",
-    "meaning": "ちがい",
-    "example": "Can you spot the difference?",
-    "translation": "ちがいを みつけられる？",
-    "group": "abstract",
-    "offset": 17,
-    "answer": "difference"
-  },
-  {
-    "word": "advantage",
-    "meaning": "りてん",
-    "example": "One advantage of walking is getting exercise.",
-    "translation": "あるくことの りてんの ひとつは うんどうに なることです。",
-    "group": "abstract",
-    "offset": 4,
-    "answer": "advantage"
-  },
-  {
-    "word": "purpose",
-    "meaning": "もくてき",
-    "example": "What is the purpose of this activity?",
-    "translation": "この かつどうの もくてきは なんですか？",
-    "group": "abstract",
-    "offset": 12,
-    "answer": "purpose"
-  },
-  {
-    "word": "tradition",
-    "meaning": "でんとう",
-    "example": "This festival is an old tradition.",
-    "translation": "この おまつりは ふるい でんとうです。",
-    "group": "abstract",
-    "offset": 24,
-    "answer": "tradition"
-  },
-  {
-    "word": "culture",
-    "meaning": "ぶんか",
-    "example": "We learned about Japanese culture.",
-    "translation": "にほんの ぶんかについて まなびました。",
-    "group": "abstract",
-    "offset": 26,
-    "answer": "culture"
-  },
-  {
-    "word": "community",
-    "meaning": "ちいきの ひとびと",
-    "example": "Our community planted trees together.",
-    "translation": "ちいきの ひとびとが いっしょに きを うえました。",
-    "group": "abstract",
-    "offset": 4,
-    "answer": "community"
-  },
-  {
-    "word": "responsibility",
-    "meaning": "せきにん",
-    "example": "Feeding the cat is my responsibility.",
-    "translation": "ネコに えさを あげるのは わたしの せきにんです。",
-    "group": "abstract",
-    "offset": 22,
-    "answer": "responsibility"
+    "answer": "worried"
   }
 ];
